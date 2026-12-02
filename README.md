@@ -1,11 +1,15 @@
 # Study Den
 
+![An emoji of a tiger wearing nerdy sunglasses](logo.png)
+
+**Live website here: [studyden.ryly.dev](https://studyden.ryly.dev)** (resets every day)
+
 A web app for finding a place to study on the Mizzou campus and people to study with.
 
 - **Study spot map:** Students add study spots to a campus map and list each spot's amenities. They also report how busy and noisy a spot is and how many seats are open.
 - **Study group meetups:** Students and tutors schedule study meetups at a spot for one or more courses. Users see the meetups for the courses they take or tutor, and RSVP to them.
 
-This is my Phase 3 project for CMP_SC 3380 (`2026FS-CMP_SC-3380-01`). It will be live at [studyden.ryly.dev](https://studyden.ryly.dev).
+This is my Phase 3 project for CMP_SC 3380 (`2026FS-CMP_SC-3380-01`).
 
 ## Tech stack
 
@@ -52,9 +56,12 @@ The first start creates the `study_spots` database, then runs `db/schema.sql` an
 Development mode prints every SQL statement the app runs, with its parameters, which is useful for checking the queries. It needs [Bun](https://bun.sh) 1.2 or newer. Set `DATABASE_URL` in `.env` with the same password as `DB_PASSWORD`, then run:
 
 ```sh
+# Install dependencies
 bun install
-bun run db:up   # starts only MySQL
-bun run dev     # http://localhost:5173
+# Start the MSQL database
+bun run db:up
+# Start the development web server at http://localhost:5173
+bun run dev
 ```
 
 ### Database commands
@@ -78,6 +85,9 @@ All dates and times are campus time (America/Chicago). The MySQL container's clo
 | `DATABASE_URL` | dev mode only | `mysql://study_spots:<DB_PASSWORD>@localhost:3306/study_spots`. The Docker app builds its own from `DB_PASSWORD`. |
 | `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | no | Turn on Discord login |
 | `ORIGIN` | public deploys | The app's public URL, such as `https://studyden.ryly.dev`. Defaults to `http://localhost:3000`. |
+| `COMPOSE_PROFILES` | no | Set it to `reset` to reset the database every day ([Daily reset](#daily-reset)) |
+| `RESET_AT` | no | Campus time of the daily reset. Defaults to `04:00`. |
+| `DEPLOY_HOST`, `DEPLOY_DIR` | `bun run deploy` only | The SSH host and the folder on it to copy the app into |
 
 ### Discord login (optional)
 
@@ -88,6 +98,14 @@ All dates and times are campus time (America/Chicago). The MySQL container's clo
 ### Deploying publicly
 
 Run the same `docker compose up -d --build` on the server and set `ORIGIN` to the public URL. SvelteKit uses it for its CSRF check, and Discord login uses it for the redirect. Put a reverse proxy with HTTPS in front of port 3000. MySQL only listens on the server's localhost.
+
+`bun run deploy` does this from your machine. It copies the app to `DEPLOY_DIR` on `DEPLOY_HOST` with `rsync`, then rebuilds it there. It never copies `.env`, so the server keeps its own.
+
+#### Daily reset
+
+With `COMPOSE_PROFILES=reset` in the server's `.env`, the `reset` service reloads `db/schema.sql` and `db/seed.sql` every day at `RESET_AT`, like `bun run db:reset`. It's a `mysql:8.4` container running [`db/reset-daily.sh`](db/reset-daily.sh), which sleeps until the next reset. Without the profile, the service never starts, so a local database keeps its data.
+
+A reset starts user IDs over, so an old login could point at someone else's new account. Each session cookie stores when it was signed, and the app compares that to the `CREATE_TIME` of the `USER` table (`db.ts` → `databaseCreatedAt`). Sessions from before the last reset are logged out.
 
 ## Logging in
 

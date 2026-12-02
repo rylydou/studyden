@@ -10,7 +10,7 @@
 	afterNavigate(({ from }) => (cameFromApp = !!from));
 </script>
 
-<svelte:head><title>Your account · Mizzou Study Spots</title></svelte:head>
+<svelte:head><title>Your account · Study Den</title></svelte:head>
 
 <AccountDialog
 	user={data.user}

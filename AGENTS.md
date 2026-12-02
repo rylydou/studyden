@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Mizzou Study Spots: a SvelteKit app for finding study spots on a campus map and scheduling study meetups. It's a solo CMP_SC 3380 (databases) project, so the SQL is the graded part. See `README.md` for setup and where each feature's SQL lives.
+Study Den: a SvelteKit app for finding study spots on a campus map and scheduling study meetups. It's a solo CMP_SC 3380 (databases) project, so the SQL is the graded part. See `README.md` for setup and where each feature's SQL lives.
 
 ## Stack
 - SvelteKit 3 + Svelte 5 (runes), TypeScript, Bun, Tailwind 4 + DaisyUI 5, Material Symbols via `unplugin-icons`.

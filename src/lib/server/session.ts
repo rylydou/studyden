@@ -29,12 +29,17 @@ function unseal<T>(cookie: string | undefined): T | null {
 const options = (maxAge: number) =>
 	({ path: '/', httpOnly: true, sameSite: 'lax', secure: !dev, maxAge }) as const;
 
+export type Session = { userId: number; issuedAt: number };
+
 export function setSession(cookies: Cookies, userId: number) {
-	cookies.set('session', seal({ userId }), options(60 * 60 * 24 * 30));
+	const session: Session = { userId, issuedAt: Math.floor(Date.now() / 1000) };
+	cookies.set('session', seal(session), options(60 * 60 * 24 * 30));
 }
 
-export function getSessionUserId(cookies: Cookies): number | null {
-	return unseal<{ userId: number }>(cookies.get('session'))?.userId ?? null;
+export function getSession(cookies: Cookies): Session | null {
+	const session = unseal<Partial<Session>>(cookies.get('session'));
+	if (typeof session?.userId !== 'number') return null;
+	return { userId: session.userId, issuedAt: session.issuedAt ?? 0 };
 }
 
 export function clearSession(cookies: Cookies) {

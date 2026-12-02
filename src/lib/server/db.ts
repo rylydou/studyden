@@ -77,6 +77,18 @@ export async function transaction<T>(fn: (conn: PoolConnection) => Promise<T>): 
 	}
 }
 
+/**
+ * When schema.sql last created the database, in Unix seconds. A reset starts user IDs over, so a session
+ * from before it may point at someone else's account. Not logged: it runs on every request.
+ */
+export async function databaseCreatedAt(): Promise<number> {
+	const [rows] = await pool.query(
+		`SELECT UNIX_TIMESTAMP(CREATE_TIME) AS Created FROM information_schema.TABLES
+		WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = 'USER'`
+	);
+	return (rows as { Created: number }[])[0]?.Created ?? 0;
+}
+
 /** MySQL error code of a failed query, e.g. 'ER_DUP_ENTRY'. */
 export function sqlError(err: unknown): string | undefined {
 	return (err as { code?: string })?.code;

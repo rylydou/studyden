@@ -7,7 +7,7 @@
 	let { data, form }: PageProps = $props();
 </script>
 
-<svelte:head><title>Create your account · Mizzou Study Spots</title></svelte:head>
+<svelte:head><title>Create your account · Study Den</title></svelte:head>
 
 <AccountDialog
 	next={data.next}

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import './layout.css';
-	import favicon from '#lib/assets/favicon.svg';
+	import logo from '#lib/assets/logo.png';
 	import { afterNavigate } from '$app/navigation';
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
@@ -51,9 +51,9 @@
 
 <svelte:window bind:innerWidth />
 <svelte:head>
-	<link rel="icon" href={favicon} />
+	<link rel="icon" type="image/png" href={logo} />
 	<meta name="color-scheme" content="light" />
-	<title>Mizzou Study Spots</title>
+	<title>Study Den</title>
 </svelte:head>
 
 <div class="fixed inset-0 overflow-hidden bg-base-200">
@@ -63,10 +63,8 @@
 	<header class="pointer-events-none absolute inset-x-0 top-0 z-30 flex items-start justify-between gap-2 p-3">
 		<nav data-map-obstacle class="pointer-events-auto flex items-center gap-1 rounded-box border border-base-300 bg-base-100 p-1 shadow-lg">
 			<a href="/" class="flex items-center gap-1.5 px-2 font-bold tracking-tight">
-				<span class="grid size-7 place-items-center rounded-field bg-primary text-primary-content">
-					<Icon name="school" class="size-5" />
-				</span>
-				<span class="hidden sm:inline">Mizzou <span class="text-accent">Study Spots</span></span>
+				<img src={logo} alt="" width="28" height="28" class="size-7" />
+				<span class="hidden sm:inline">Study <span class="text-accent">Den</span></span>
 			</a>
 			{#each links as link}
 				<a href={link.href} aria-label={link.label} class="btn btn-sm gap-1.5 {isActive(link.href) ? 'btn-primary' : 'btn-ghost'}">

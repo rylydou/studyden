@@ -3,6 +3,9 @@
 #   docker compose up -d db               database only (for `bun run dev`)
 #   docker compose up -d --build          database + app on http://localhost:3000
 #   docker compose down -v                stop and delete the data (re-seeds on next start)
+#
+# The `reset` service reloads schema.sql and seed.sql every day. It only runs with
+# COMPOSE_PROFILES=reset in .env, which the public deploy sets.
 
 name: study-spots
 
@@ -48,6 +51,21 @@ services:
       ORIGIN: ${ORIGIN:-http://localhost:3000}
     ports:
       - "${APP_PORT:-3000}:3000"
+
+  reset:
+    image: mysql:8.4
+    profiles: [reset]
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    entrypoint: ["sh", "/db/reset-daily.sh"]
+    environment:
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      TZ: America/Chicago
+      RESET_AT: ${RESET_AT:-04:00}
+    volumes:
+      - ./db:/db:ro
 
 volumes:
   mysql-data:

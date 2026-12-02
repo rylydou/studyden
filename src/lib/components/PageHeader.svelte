@@ -13,7 +13,7 @@
 	let { title, subtitle = null, back = null, onback, children }: Props = $props();
 </script>
 
-<svelte:head><title>{title} · Mizzou Study Spots</title></svelte:head>
+<svelte:head><title>{title} · Study Den</title></svelte:head>
 
 <header class="mb-4">
 	{#if back}

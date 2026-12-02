@@ -16,6 +16,7 @@
 		"db:reset": "cat db/schema.sql db/seed.sql | ./db/mysql.sh",
 		"db:shell": "./db/mysql.sh study_spots",
 		"db:generate-seed": "bun db/generate-seed.ts",
+		"deploy": ". ./.env && rsync -rlptz --delete --exclude=.git --exclude=node_modules --exclude=build --exclude=.svelte-kit --exclude='.env*' --exclude=.campus-map --exclude=.agents --exclude=.claude --exclude=.vscode --exclude=.DS_Store ./ \"${DEPLOY_HOST:?Set DEPLOY_HOST in .env}:${DEPLOY_DIR:?Set DEPLOY_DIR in .env}/\" && ssh \"$DEPLOY_HOST\" \"cd '$DEPLOY_DIR' && docker compose up -d --build\"",
 		"map:download": "python3 -I scripts/download-campus-map.py .campus-map/raw",
 		"map:build": "python3 -I scripts/render-campus-map.py .campus-map/raw .campus-map/campus-map.svg && cp .campus-map/campus-map.json static/ && cp .campus-map/campus-map.buildings.json src/lib/server/buildings.json",
 		"prepare": "svelte-kit sync || echo ''",
