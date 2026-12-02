@@ -1,0 +1,16 @@
+node_modules
+build
+.svelte-kit
+.env
+.env.*
+!.env.example
+.DS_Store
+Dockerfile
+compose.yaml
+scripts
+.campus-map
+.agents
+.claude
+.vscode
+AGENTS.md
+skills-lock.json

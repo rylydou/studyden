@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+/* One light theme, always: Mizzou gold on warm white. */
+@plugin 'daisyui' {
+	themes: false;
+}
+
+@plugin 'daisyui/theme' {
+	name: 'mizzou';
+	default: true;
+	prefersdark: false;
+	color-scheme: light;
+
+	--color-base-100: #ffffff;
+	--color-base-200: #f7f5f0;
+	--color-base-300: #e8e3d8;
+	--color-base-content: #1f1b14;
+	--color-primary: #f1b82d;
+	--color-primary-content: #1f1608;
+	--color-secondary: #1f1b14;
+	--color-secondary-content: #ffffff;
+	--color-accent: #a67c12;
+	--color-accent-content: #ffffff;
+	--color-neutral: #2d2820;
+	--color-neutral-content: #f7f5f0;
+	--color-info: #3b7fc4;
+	--color-info-content: #ffffff;
+	--color-success: #3f9c5a;
+	--color-success-content: #ffffff;
+	--color-warning: #e8833a;
+	--color-warning-content: #ffffff;
+	--color-error: #d64545;
+	--color-error-content: #ffffff;
+
+	--radius-selector: 1rem;
+	--radius-field: 0.625rem;
+	--radius-box: 1rem;
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+	--border: 1px;
+	--depth: 1;
+	--noise: 0;
+}
+
+/* The app is one fixed, full-window map: no page scroll, bounce, or pull-to-refresh. */
+html {
+	overscroll-behavior: none;
+}
+
+/* Until the popover polyfill loads (browsers without the Popover API), keep popovers hidden. */
+@supports not selector(:popover-open) {
+	[popover]:not(.\:popover-open) {
+		display: none;
+	}
+}

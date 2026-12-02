@@ -1,0 +1,53 @@
+# MySQL plus the app. Values like ${DB_PASSWORD} come from .env next to this file.
+#
+#   docker compose up -d db               database only (for `bun run dev`)
+#   docker compose up -d --build          database + app on http://localhost:3000
+#   docker compose down -v                stop and delete the data (re-seeds on next start)
+
+name: study-spots
+
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      MYSQL_DATABASE: study_spots
+      MYSQL_USER: study_spots
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+      # Campus time, so the server's SYSTEM time zone matches what the app uses.
+      TZ: America/Chicago
+    ports:
+      # Localhost only: lets `bun run dev` on this machine reach the database.
+      - "127.0.0.1:${DB_PORT:-3306}:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      # Run once, when the data volume is empty. `bun run db:reset` reruns them.
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ./db/seed.sql:/docker-entrypoint-initdb.d/2-seed.sql:ro
+    healthcheck:
+      # Over TCP, so it stays unhealthy while the first-run setup is still going.
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "--silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: mysql://study_spots:${DB_PASSWORD}@db:3306/study_spots
+      SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET in .env}
+      DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID:-}
+      DISCORD_CLIENT_SECRET: ${DISCORD_CLIENT_SECRET:-}
+      # The public URL. Needed for form submissions (CSRF check) and the Discord redirect.
+      ORIGIN: ${ORIGIN:-http://localhost:3000}
+    ports:
+      - "${APP_PORT:-3000}:3000"
+
+volumes:
+  mysql-data:

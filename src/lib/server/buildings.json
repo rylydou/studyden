@@ -1,0 +1,2746 @@
+[
+ {
+  "id": "b160438",
+  "name": "401 East Stewart Rd",
+  "code": "37040",
+  "type": "MU BUILDINGS",
+  "x": 431,
+  "y": 795
+ },
+ {
+  "id": "b68322",
+  "name": "A.p. Green Chapel",
+  "code": "37234",
+  "type": "MU BUILDINGS",
+  "x": 1587,
+  "y": 1014
+ },
+ {
+  "id": "b72741",
+  "name": "Abattoir",
+  "code": "37001",
+  "type": "MU BUILDINGS",
+  "x": 2584,
+  "y": 1579
+ },
+ {
+  "id": "b73724",
+  "name": "Abattoir Annex",
+  "code": "37171",
+  "type": "MU MISC BUILDINGS",
+  "x": 2592,
+  "y": 1598
+ },
+ {
+  "id": "b70486",
+  "name": "Academic Support Center",
+  "code": "37065",
+  "type": "MU BUILDINGS",
+  "x": 664,
+  "y": 794
+ },
+ {
+  "id": "b68125",
+  "name": "Agricultural Engineering",
+  "code": "37154",
+  "type": "MU BUILDINGS",
+  "x": 2435,
+  "y": 1683
+ },
+ {
+  "id": "b70391",
+  "name": "Agriculture Laboratory",
+  "code": "37003",
+  "type": "MU BUILDINGS",
+  "x": 1626,
+  "y": 1363
+ },
+ {
+  "id": "b75340",
+  "name": "Agriculture Science Bldg",
+  "code": "37002",
+  "type": "MU BUILDINGS",
+  "x": 1560,
+  "y": 1410
+ },
+ {
+  "id": "b68144",
+  "name": "Alpha Chi Omega",
+  "code": "Sor-ACO",
+  "type": "MU GREEK",
+  "x": 750,
+  "y": 1715
+ },
+ {
+  "id": "b72903",
+  "name": "Alpha Delta Pi",
+  "code": "Sor-ADP",
+  "type": "MU GREEK",
+  "x": 651,
+  "y": 1602
+ },
+ {
+  "id": "b70166",
+  "name": "Alpha Epsilon Pi",
+  "code": "Frat-AEP",
+  "type": "MU GREEK",
+  "x": 796,
+  "y": 1812
+ },
+ {
+  "id": "b74597",
+  "name": "Alpha Gamma Rho",
+  "code": "Frat-AGR",
+  "type": "MU GREEK",
+  "x": 2071,
+  "y": 1113
+ },
+ {
+  "id": "b70754",
+  "name": "Alpha Gamma Sigma",
+  "code": null,
+  "type": "MU GREEK",
+  "x": 500,
+  "y": 1573
+ },
+ {
+  "id": "b72770",
+  "name": "Alpha Gamma Sigma",
+  "code": "Frat-AGS",
+  "type": "MU GREEK",
+  "x": 463,
+  "y": 1455
+ },
+ {
+  "id": "b75629",
+  "name": "Alpha Gamma Sigma",
+  "code": null,
+  "type": "MU GREEK",
+  "x": 473,
+  "y": 1497
+ },
+ {
+  "id": "b71874",
+  "name": "Alpha Kappa Lambda",
+  "code": null,
+  "type": "MU GREEK",
+  "x": 598,
+  "y": 1218
+ },
+ {
+  "id": "b73050",
+  "name": "Alpha Phi",
+  "code": "Sor-AP",
+  "type": "MU GREEK",
+  "x": 427,
+  "y": 1755
+ },
+ {
+  "id": "b69899",
+  "name": "Alpha Tau Omega",
+  "code": "Frat-ATO",
+  "type": "MU GREEK",
+  "x": 642,
+  "y": 1779
+ },
+ {
+  "id": "b69267",
+  "name": "Anheuser-busch Natural Resources",
+  "code": "37175",
+  "type": "MU BUILDINGS",
+  "x": 1691,
+  "y": 1427
+ },
+ {
+  "id": "b74603",
+  "name": "Animal Resource Center",
+  "code": "37159",
+  "type": "MU BUILDINGS",
+  "x": 3046,
+  "y": 2306
+ },
+ {
+  "id": "b73944",
+  "name": "Animal Science Research Center",
+  "code": "37254",
+  "type": "MU BUILDINGS",
+  "x": 2849,
+  "y": 2082
+ },
+ {
+  "id": "b74234",
+  "name": "Arts & Science Building",
+  "code": "37012",
+  "type": "MU BUILDINGS",
+  "x": 1263,
+  "y": 1270
+ },
+ {
+  "id": "b69988",
+  "name": "Asrc Unit F",
+  "code": "37270",
+  "type": "MU BUILDINGS",
+  "x": 3044,
+  "y": 2203
+ },
+ {
+  "id": "b160462",
+  "name": "Baghouse - Em",
+  "code": "37444",
+  "type": "MISC STRUCTURES",
+  "x": 377,
+  "y": 798
+ },
+ {
+  "id": "b70052",
+  "name": "Beta Sigma Psi",
+  "code": "Frat-BSP",
+  "type": "MU GREEK",
+  "x": 2079,
+  "y": 315
+ },
+ {
+  "id": "b71694",
+  "name": "Beta Theta Pi",
+  "code": "Frat-BTP",
+  "type": "MU GREEK",
+  "x": 2081,
+  "y": 988
+ },
+ {
+  "id": "b160424",
+  "name": "Bfb-1 Addition",
+  "code": "37482",
+  "type": "MU BUILDINGS",
+  "x": 440,
+  "y": 765
+ },
+ {
+  "id": "b73425",
+  "name": "Bingham Dining Hall",
+  "code": "37244",
+  "type": "MU BUILDINGS",
+  "x": 2185,
+  "y": 1837
+ },
+ {
+  "id": "b69804",
+  "name": "Bluford Hall",
+  "code": "37494",
+  "type": "MU BUILDINGS",
+  "x": 593,
+  "y": 2071
+ },
+ {
+  "id": "b72288",
+  "name": "Bond Life Sciences Center",
+  "code": "37156",
+  "type": "MU BUILDINGS",
+  "x": 1849,
+  "y": 1365
+ },
+ {
+  "id": "b71294",
+  "name": "Brewer Field House",
+  "code": "37013",
+  "type": "MU BUILDINGS",
+  "x": 1378,
+  "y": 1604
+ },
+ {
+  "id": "b70753",
+  "name": "Brooks Hall",
+  "code": "37493",
+  "type": "MU BUILDINGS",
+  "x": 575,
+  "y": 2164
+ },
+ {
+  "id": "b163251",
+  "name": "Campus Facilities Garage",
+  "code": "37563",
+  "type": "MU MISC BUILDINGS",
+  "x": 3234,
+  "y": 2585
+ },
+ {
+  "id": "b75251",
+  "name": "Campus Facilities Greenhouse",
+  "code": "37282",
+  "type": "MU MISC BUILDINGS",
+  "x": 1371,
+  "y": 3440
+ },
+ {
+  "id": "b163248",
+  "name": "Campus Facilities Salt Storage",
+  "code": "37560",
+  "type": "MU MISC BUILDINGS",
+  "x": 3177,
+  "y": 2598
+ },
+ {
+  "id": "b75154",
+  "name": "Campus Facilities Storage Building",
+  "code": "37085",
+  "type": "MU MISC BUILDINGS",
+  "x": 1477,
+  "y": 3244
+ },
+ {
+  "id": "b164858",
+  "name": "Campus Facilities Topsoil Storage",
+  "code": "37559",
+  "type": "MU MISC BUILDINGS",
+  "x": 3171,
+  "y": 2580
+ },
+ {
+  "id": "b67920",
+  "name": "Center Hall",
+  "code": "37291",
+  "type": "MU BUILDINGS",
+  "x": 432,
+  "y": 2104
+ },
+ {
+  "id": "b73355",
+  "name": "Cf Salt Shed",
+  "code": "37392",
+  "type": "MU MISC BUILDINGS",
+  "x": 1393,
+  "y": 3344
+ },
+ {
+  "id": "b152045",
+  "name": "Ch-hsmb Skybridge",
+  "code": "42017",
+  "type": "MU BUILDINGS",
+  "x": 1538,
+  "y": 2160
+ },
+ {
+  "id": "b69276",
+  "name": "Chemistry Building",
+  "code": "37257",
+  "type": "MU BUILDINGS",
+  "x": 1923,
+  "y": 1116
+ },
+ {
+  "id": "b68374",
+  "name": "Chemistry Teaching Laboratory",
+  "code": "37278",
+  "type": "MU BUILDINGS",
+  "x": 1956,
+  "y": 1153
+ },
+ {
+  "id": "b68872",
+  "name": "Chi Omega",
+  "code": "Sor-CO",
+  "type": "MU GREEK",
+  "x": 497,
+  "y": 1691
+ },
+ {
+  "id": "b126765",
+  "name": "Childrens's Hospital",
+  "code": "42016",
+  "type": "MU BUILDINGS",
+  "x": 1440,
+  "y": 2111
+ },
+ {
+  "id": "b75460",
+  "name": "Clark Hall",
+  "code": "37091",
+  "type": "MU BUILDINGS",
+  "x": 385,
+  "y": 1309
+ },
+ {
+  "id": "b69515",
+  "name": "Clinical Support & Education Bldg",
+  "code": "42000",
+  "type": "MU BUILDINGS",
+  "x": 1045,
+  "y": 2118
+ },
+ {
+  "id": "b75246",
+  "name": "Clydesdale Hall",
+  "code": "37379",
+  "type": "MU BUILDINGS",
+  "x": 2669,
+  "y": 1902
+ },
+ {
+  "id": "b71261",
+  "name": "College Ave Pedestrian Bridge",
+  "code": "37160",
+  "type": "MU BUILDINGS",
+  "x": 2038,
+  "y": 1791
+ },
+ {
+  "id": "b68710",
+  "name": "College Ave Substation",
+  "code": "37904",
+  "type": "MU MISC BUILDINGS",
+  "x": 1894,
+  "y": 1197
+ },
+ {
+  "id": "b73321",
+  "name": "College Avenue Hall",
+  "code": "37219",
+  "type": "MU BUILDINGS",
+  "x": 2110,
+  "y": 1718
+ },
+ {
+  "id": "b73739",
+  "name": "Columbia Fire Station #3",
+  "code": "37221",
+  "type": "MU BUILDINGS",
+  "x": 2333,
+  "y": 2096
+ },
+ {
+  "id": "b75415",
+  "name": "Compactor Enclosure",
+  "code": "42003",
+  "type": "MU MISC BUILDINGS",
+  "x": 997,
+  "y": 2079
+ },
+ {
+  "id": "b68477",
+  "name": "Conley Avenue Parking Structure",
+  "code": "37164",
+  "type": "MU BUILDINGS",
+  "x": 661,
+  "y": 976
+ },
+ {
+  "id": "b68209",
+  "name": "Conley House",
+  "code": "37025",
+  "type": "MU BUILDINGS",
+  "x": 684,
+  "y": 1134
+ },
+ {
+  "id": "b70219",
+  "name": "Connaway Hall",
+  "code": "37017",
+  "type": "MU BUILDINGS",
+  "x": 2493,
+  "y": 1423
+ },
+ {
+  "id": "b71777",
+  "name": "Cornell Hall",
+  "code": "37280",
+  "type": "MU BUILDINGS",
+  "x": 945,
+  "y": 1394
+ },
+ {
+  "id": "b71838",
+  "name": "Critical Care",
+  "code": "42302",
+  "type": "MU BUILDINGS",
+  "x": 1195,
+  "y": 2143
+ },
+ {
+  "id": "b68500",
+  "name": "Crowder Hall",
+  "code": "37018",
+  "type": "MU BUILDINGS",
+  "x": 899,
+  "y": 1937
+ },
+ {
+  "id": "b68965",
+  "name": "Crowder Hall Annex",
+  "code": "37176",
+  "type": "MU MISC BUILDINGS",
+  "x": 955,
+  "y": 1931
+ },
+ {
+  "id": "b69274",
+  "name": "Curtis Hall",
+  "code": "37019",
+  "type": "MU BUILDINGS",
+  "x": 1817,
+  "y": 1054
+ },
+ {
+  "id": "b74258",
+  "name": "Defoe-graham Hall",
+  "code": "37318",
+  "type": "MU BUILDINGS",
+  "x": 1463,
+  "y": 1871
+ },
+ {
+  "id": "b71848",
+  "name": "Delta Chi",
+  "code": "Frat-FARM",
+  "type": "MU GREEK",
+  "x": 613,
+  "y": 1952
+ },
+ {
+  "id": "b69898",
+  "name": "Delta Delta Delta",
+  "code": "Sor-DDD",
+  "type": "MU GREEK",
+  "x": 640,
+  "y": 1701
+ },
+ {
+  "id": "b73997",
+  "name": "Delta Gamma",
+  "code": "Sor-DG",
+  "type": "MU GREEK",
+  "x": 439,
+  "y": 1669
+ },
+ {
+  "id": "b74774",
+  "name": "Delta Sigma Phi",
+  "code": null,
+  "type": "MU GREEK",
+  "x": 664,
+  "y": 1546
+ },
+ {
+  "id": "b74326",
+  "name": "Discovery Hall",
+  "code": "37038",
+  "type": "MU BUILDINGS",
+  "x": 1957,
+  "y": 1974
+ },
+ {
+  "id": "b72983",
+  "name": "Dogwood",
+  "code": "37332",
+  "type": "MU BUILDINGS",
+  "x": 1332,
+  "y": 1976
+ },
+ {
+  "id": "b69068",
+  "name": "Donald W Reynolds Journalism Institute",
+  "code": "37074",
+  "type": "MU BUILDINGS",
+  "x": 1170,
+  "y": 609
+ },
+ {
+  "id": "b145965",
+  "name": "Dr. Dan Brown Building",
+  "code": "37440",
+  "type": "MU BUILDINGS",
+  "x": 2770,
+  "y": 1778
+ },
+ {
+  "id": "b169652",
+  "name": "Dr. Dan Brown Building",
+  "code": "37558",
+  "type": "MU BUILDINGS",
+  "x": 2707,
+  "y": 1785
+ },
+ {
+  "id": "b68347",
+  "name": "Eagle Aviary",
+  "code": "37616",
+  "type": "MU BUILDINGS",
+  "x": 3154,
+  "y": 1566
+ },
+ {
+  "id": "b71696",
+  "name": "East Campus Chiller Plant",
+  "code": "37389",
+  "type": "MU BUILDINGS",
+  "x": 2641,
+  "y": 2224
+ },
+ {
+  "id": "b99567",
+  "name": "East Campus Plant Growth Facility",
+  "code": "37505",
+  "type": "MU BUILDINGS",
+  "x": 2950,
+  "y": 2487
+ },
+ {
+  "id": "b75299",
+  "name": "Eckles Hall",
+  "code": "37020",
+  "type": "MU BUILDINGS",
+  "x": 2262,
+  "y": 1602
+ },
+ {
+  "id": "b73726",
+  "name": "Ehs Universal Waste",
+  "code": "37030",
+  "type": "MU MISC BUILDINGS",
+  "x": 3134,
+  "y": 2519
+ },
+ {
+  "id": "b160463",
+  "name": "Electrical Building",
+  "code": "37446",
+  "type": "MISC STRUCTURES",
+  "x": 345,
+  "y": 769
+ },
+ {
+  "id": "b69285",
+  "name": "Ellis Library",
+  "code": "37056",
+  "type": "MU BUILDINGS",
+  "x": 1387,
+  "y": 1100
+ },
+ {
+  "id": "b72245",
+  "name": "Ellis Library 1987 Addition",
+  "code": "37167",
+  "type": "MU BUILDINGS",
+  "x": 1387,
+  "y": 1169
+ },
+ {
+  "id": "b160451",
+  "name": "Em Pp South Stack",
+  "code": "37445",
+  "type": "MISC STRUCTURES",
+  "x": 348,
+  "y": 796
+ },
+ {
+  "id": "b160402",
+  "name": "Em Warehouse Pump Bldg",
+  "code": "37324",
+  "type": "MU MISC BUILDINGS",
+  "x": 451,
+  "y": 614
+ },
+ {
+  "id": "b160428",
+  "name": "Energy Management Main Office",
+  "code": "37169",
+  "type": "MU BUILDINGS",
+  "x": 398,
+  "y": 704
+ },
+ {
+  "id": "b160567",
+  "name": "Energy Management Warehouse",
+  "code": "37227",
+  "type": "MU BUILDINGS",
+  "x": 418,
+  "y": 594
+ },
+ {
+  "id": "b73998",
+  "name": "Evans Scholars",
+  "code": "Frat-EVNS",
+  "type": "MU GREEK",
+  "x": 774,
+  "y": 1972
+ },
+ {
+  "id": "b71358",
+  "name": "Excellence Hall",
+  "code": "37037",
+  "type": "MU BUILDINGS",
+  "x": 1959,
+  "y": 1878
+ },
+ {
+  "id": "b72085",
+  "name": "Farmhouse",
+  "code": "Frat-DSP",
+  "type": "MU GREEK",
+  "x": 768,
+  "y": 1510
+ },
+ {
+  "id": "b71208",
+  "name": "Fine Arts Building (art)",
+  "code": "37026",
+  "type": "MU BUILDINGS",
+  "x": 1446,
+  "y": 817
+ },
+ {
+  "id": "b75152",
+  "name": "Fine Arts Building Music & Drama",
+  "code": "37232",
+  "type": "MU BUILDINGS",
+  "x": 1443,
+  "y": 915
+ },
+ {
+  "id": "b160450",
+  "name": "Fuel Oil Tank 1 - Em",
+  "code": "37554",
+  "type": "MISC STRUCTURES",
+  "x": 440,
+  "y": 625
+ },
+ {
+  "id": "b160433",
+  "name": "Fuel Oil Tank 2 - Em",
+  "code": "37555",
+  "type": "MISC STRUCTURES",
+  "x": 447,
+  "y": 629
+ },
+ {
+  "id": "b70891",
+  "name": "Gaines/oldham Black Culture Center",
+  "code": "37343",
+  "type": "MU BUILDINGS",
+  "x": 1714,
+  "y": 1695
+ },
+ {
+  "id": "b73941",
+  "name": "Galena",
+  "code": "37331",
+  "type": "MU BUILDINGS",
+  "x": 1282,
+  "y": 1887
+ },
+ {
+  "id": "b73092",
+  "name": "Gamma Phi Beta",
+  "code": "Sor-GPB",
+  "type": "MU GREEK",
+  "x": 760,
+  "y": 1635
+ },
+ {
+  "id": "b73123",
+  "name": "Gannett",
+  "code": "37061",
+  "type": "MU BUILDINGS",
+  "x": 1098,
+  "y": 511
+ },
+ {
+  "id": "b160382",
+  "name": "Gas Turbine Bldg Chilled Water Plant Addition",
+  "code": "37544",
+  "type": "MU BUILDINGS",
+  "x": 513,
+  "y": 551
+ },
+ {
+  "id": "b160436",
+  "name": "Gas Turbine Plant",
+  "code": "37246",
+  "type": "MU BUILDINGS",
+  "x": 543,
+  "y": 620
+ },
+ {
+  "id": "b75646",
+  "name": "Gateway Hall",
+  "code": "37398",
+  "type": "MU BUILDINGS",
+  "x": 1893,
+  "y": 2163
+ },
+ {
+  "id": "b74403",
+  "name": "General Services Building",
+  "code": "37224",
+  "type": "MU BUILDINGS",
+  "x": 1272,
+  "y": 3048
+ },
+ {
+  "id": "b68210",
+  "name": "Gentry Hall",
+  "code": "37115",
+  "type": "MU BUILDINGS",
+  "x": 1598,
+  "y": 1126
+ },
+ {
+  "id": "b73119",
+  "name": "Geological Sciences Building",
+  "code": "37027",
+  "type": "MU BUILDINGS",
+  "x": 981,
+  "y": 577
+ },
+ {
+  "id": "b75084",
+  "name": "Gillett Hall",
+  "code": "37335",
+  "type": "MU BUILDINGS",
+  "x": 1864,
+  "y": 1669
+ },
+ {
+  "id": "b68407",
+  "name": "Greenhouse 18",
+  "code": "37046",
+  "type": "MU BUILDINGS",
+  "x": 2428,
+  "y": 2032
+ },
+ {
+  "id": "b69019",
+  "name": "Greenhouse 19",
+  "code": "37047",
+  "type": "MU BUILDINGS",
+  "x": 2426,
+  "y": 2146
+ },
+ {
+  "id": "b74855",
+  "name": "Greenhouse 20",
+  "code": "37043",
+  "type": "MU BUILDINGS",
+  "x": 2474,
+  "y": 2139
+ },
+ {
+  "id": "b74347",
+  "name": "Greenhouse 21",
+  "code": "37045",
+  "type": "MU BUILDINGS",
+  "x": 2477,
+  "y": 2026
+ },
+ {
+  "id": "b70082",
+  "name": "Greenhouse 22 Storage Shed",
+  "code": "37320",
+  "type": "MU MISC BUILDINGS",
+  "x": 2415,
+  "y": 1981
+ },
+ {
+  "id": "b74963",
+  "name": "Greenhouse 22e",
+  "code": "37182",
+  "type": "MU BUILDINGS",
+  "x": 2439,
+  "y": 1991
+ },
+ {
+  "id": "b68113",
+  "name": "Greenhouse 22w",
+  "code": "37183",
+  "type": "MU BUILDINGS",
+  "x": 2418,
+  "y": 1991
+ },
+ {
+  "id": "b70398",
+  "name": "Greenhouse 23",
+  "code": "37093",
+  "type": "MU BUILDINGS",
+  "x": 2394,
+  "y": 2016
+ },
+ {
+  "id": "b71279",
+  "name": "Greenhouse 25",
+  "code": "37348",
+  "type": "MU BUILDINGS",
+  "x": 2484,
+  "y": 2202
+ },
+ {
+  "id": "b74184",
+  "name": "Greenhouse Storage Shed",
+  "code": "37321",
+  "type": "MU MISC BUILDINGS",
+  "x": 2405,
+  "y": 1988
+ },
+ {
+  "id": "b160410",
+  "name": "Gt Plant Stacks",
+  "code": "37553",
+  "type": "MISC STRUCTURES",
+  "x": 555,
+  "y": 578
+ },
+ {
+  "id": "b160413",
+  "name": "Gt Plant Stacks",
+  "code": "37552",
+  "type": "MISC STRUCTURES",
+  "x": 543,
+  "y": 577
+ },
+ {
+  "id": "b71244",
+  "name": "Gwynn Hall",
+  "code": "37148",
+  "type": "MU BUILDINGS",
+  "x": 1626,
+  "y": 1061
+ },
+ {
+  "id": "b74350",
+  "name": "Hatch Hall",
+  "code": "37119",
+  "type": "MU BUILDINGS",
+  "x": 2261,
+  "y": 1777
+ },
+ {
+  "id": "b72976",
+  "name": "Hatch Lobby",
+  "code": "37284",
+  "type": "MU BUILDINGS",
+  "x": 2214,
+  "y": 1778
+ },
+ {
+  "id": "b69249",
+  "name": "Hawthorn",
+  "code": "37330",
+  "type": "MU BUILDINGS",
+  "x": 1347,
+  "y": 1826
+ },
+ {
+  "id": "b68038",
+  "name": "Hearnes Multipurpose Building",
+  "code": "37256",
+  "type": "MU BUILDINGS",
+  "x": 802,
+  "y": 2949
+ },
+ {
+  "id": "b70322",
+  "name": "Heart and Vascular Clinic",
+  "code": "42091",
+  "type": "MU BUILDINGS",
+  "x": 1357,
+  "y": 2179
+ },
+ {
+  "id": "b70388",
+  "name": "Heinkel Building",
+  "code": "37143",
+  "type": "MU BUILDINGS",
+  "x": 867,
+  "y": 232
+ },
+ {
+  "id": "b70152",
+  "name": "Hill Hall",
+  "code": "37051",
+  "type": "MU BUILDINGS",
+  "x": 917,
+  "y": 941
+ },
+ {
+  "id": "b71178",
+  "name": "Hitt Street Medical Bldg",
+  "code": "42300",
+  "type": "MU BUILDINGS",
+  "x": 1598,
+  "y": 2136
+ },
+ {
+  "id": "b69505",
+  "name": "Hitt Street Parking Structure",
+  "code": "37279",
+  "type": "MU BUILDINGS",
+  "x": 1432,
+  "y": 523
+ },
+ {
+  "id": "b73756",
+  "name": "Hospital & Clinics",
+  "code": null,
+  "type": "MISC STRUCTURES",
+  "x": 1301,
+  "y": 2066
+ },
+ {
+  "id": "b74648",
+  "name": "Hospital & Clinics",
+  "code": null,
+  "type": "MISC STRUCTURES",
+  "x": 966,
+  "y": 2017
+ },
+ {
+  "id": "b105325",
+  "name": "Hospital & Clinics",
+  "code": "42083",
+  "type": "MU BUILDINGS",
+  "x": 1117,
+  "y": 2215
+ },
+ {
+  "id": "b130286",
+  "name": "Hospital Entrance",
+  "code": null,
+  "type": "MU BUILDINGS",
+  "x": 1606,
+  "y": 2212
+ },
+ {
+  "id": "b69436",
+  "name": "Hospital Lobby Concourse",
+  "code": "42181",
+  "type": "MU BUILDINGS",
+  "x": 1276,
+  "y": 2218
+ },
+ {
+  "id": "b72176",
+  "name": "Hospital Parking Garage",
+  "code": "42180",
+  "type": "MU BUILDINGS",
+  "x": 1466,
+  "y": 2230
+ },
+ {
+  "id": "b68318",
+  "name": "Hudson Hall",
+  "code": "37334",
+  "type": "MU BUILDINGS",
+  "x": 1946,
+  "y": 1591
+ },
+ {
+  "id": "b69387",
+  "name": "Hulston Hall",
+  "code": "37166",
+  "type": "MU BUILDINGS",
+  "x": 1152,
+  "y": 1258
+ },
+ {
+  "id": "b71107",
+  "name": "Jesse Hall",
+  "code": "37053",
+  "type": "MU BUILDINGS",
+  "x": 1032,
+  "y": 959
+ },
+ {
+  "id": "b73125",
+  "name": "Jesse Hall Auditorium",
+  "code": "37243",
+  "type": "MU BUILDINGS",
+  "x": 1130,
+  "y": 963
+ },
+ {
+  "id": "b74449",
+  "name": "Johnston Hall",
+  "code": "37480",
+  "type": "MU BUILDINGS",
+  "x": 1666,
+  "y": 1565
+ },
+ {
+  "id": "b72021",
+  "name": "Kappa Alpha Order",
+  "code": "Frat-KAO",
+  "type": "MU GREEK",
+  "x": 2110,
+  "y": 653
+ },
+ {
+  "id": "b72904",
+  "name": "Kappa Alpha Theta",
+  "code": "Sor-KAT",
+  "type": "MU GREEK",
+  "x": 710,
+  "y": 1962
+ },
+ {
+  "id": "b70051",
+  "name": "Kappa Delta",
+  "code": "Sor-KD",
+  "type": "MU GREEK",
+  "x": 822,
+  "y": 1517
+ },
+ {
+  "id": "b67935",
+  "name": "Kappa Kappa Gamma",
+  "code": "Sor-KKG",
+  "type": "MU GREEK",
+  "x": 647,
+  "y": 1496
+ },
+ {
+  "id": "b71114",
+  "name": "Kappa Sigma",
+  "code": "Frat-KS",
+  "type": "MU GREEK",
+  "x": 64,
+  "y": 857
+ },
+ {
+  "id": "b74614",
+  "name": "Laboratory for Infectious Disease Research",
+  "code": "37264",
+  "type": "MU BUILDINGS",
+  "x": 3376,
+  "y": 2240
+ },
+ {
+  "id": "b71106",
+  "name": "Lafferre Hall",
+  "code": "37023",
+  "type": "MU BUILDINGS",
+  "x": 872,
+  "y": 803
+ },
+ {
+  "id": "b72431",
+  "name": "Lee Hills Hall",
+  "code": "37086",
+  "type": "MU BUILDINGS",
+  "x": 1000,
+  "y": 320
+ },
+ {
+  "id": "b71439",
+  "name": "Lefevre Hall",
+  "code": "37055",
+  "type": "MU BUILDINGS",
+  "x": 1889,
+  "y": 804
+ },
+ {
+  "id": "b72564",
+  "name": "Lewis Hall",
+  "code": "37090",
+  "type": "MU BUILDINGS",
+  "x": 471,
+  "y": 1304
+ },
+ {
+  "id": "b71302",
+  "name": "Life Sciences Ctr Service Bldg",
+  "code": "37157",
+  "type": "MU BUILDINGS",
+  "x": 1791,
+  "y": 1272
+ },
+ {
+  "id": "b70463",
+  "name": "Locust Street Building East",
+  "code": "37301",
+  "type": "MU BUILDINGS",
+  "x": 869,
+  "y": 136
+ },
+ {
+  "id": "b69309",
+  "name": "Locust Street Building West",
+  "code": "37371",
+  "type": "MU BUILDINGS",
+  "x": 809,
+  "y": 139
+ },
+ {
+  "id": "b69196",
+  "name": "Lottes Health Sciences Library",
+  "code": "37144",
+  "type": "MU BUILDINGS",
+  "x": 1074,
+  "y": 1940
+ },
+ {
+  "id": "b70268",
+  "name": "Lowry Hall",
+  "code": "37039",
+  "type": "MU BUILDINGS",
+  "x": 1270,
+  "y": 946
+ },
+ {
+  "id": "b74532",
+  "name": "MU Student Center",
+  "code": "37268",
+  "type": "MU BUILDINGS",
+  "x": 1351,
+  "y": 1429
+ },
+ {
+  "id": "b73356",
+  "name": "Marching Band Shed",
+  "code": "37293",
+  "type": "MU MISC BUILDINGS",
+  "x": 910,
+  "y": 3433
+ },
+ {
+  "id": "b74655",
+  "name": "Mark Twain Hall",
+  "code": "37399",
+  "type": "MU BUILDINGS",
+  "x": 518,
+  "y": 966
+ },
+ {
+  "id": "b70827",
+  "name": "Mason Eye Institute",
+  "code": "42089",
+  "type": "MU BUILDINGS",
+  "x": 1321,
+  "y": 2182
+ },
+ {
+  "id": "b70320",
+  "name": "Mathematical Sciences Building",
+  "code": "37252",
+  "type": "MU BUILDINGS",
+  "x": 1162,
+  "y": 1581
+ },
+ {
+  "id": "b72125",
+  "name": "Mcalester",
+  "code": "37059",
+  "type": "MU BUILDINGS",
+  "x": 845,
+  "y": 528
+ },
+ {
+  "id": "b72992",
+  "name": "Mcalester Hall Annex",
+  "code": "37008",
+  "type": "MU BUILDINGS",
+  "x": 856,
+  "y": 478
+ },
+ {
+  "id": "b70782",
+  "name": "Mcdavid Hall",
+  "code": "37125",
+  "type": "MU BUILDINGS",
+  "x": 673,
+  "y": 497
+ },
+ {
+  "id": "b71651",
+  "name": "Mch Golf Cart Structure",
+  "code": "37333",
+  "type": "MU MISC BUILDINGS",
+  "x": 1297,
+  "y": 2003
+ },
+ {
+  "id": "b71407",
+  "name": "Mchaney Hall",
+  "code": "42127",
+  "type": "MU BUILDINGS",
+  "x": 1342,
+  "y": 2271
+ },
+ {
+  "id": "b68902",
+  "name": "Mckee Gymnasium",
+  "code": "37104",
+  "type": "MU BUILDINGS",
+  "x": 1569,
+  "y": 1275
+ },
+ {
+  "id": "b73487",
+  "name": "Mcreynolds Hall",
+  "code": "37126",
+  "type": "MU BUILDINGS",
+  "x": 674,
+  "y": 387
+ },
+ {
+  "id": "b70694",
+  "name": "Med Science Bio Waste Dump",
+  "code": "37273",
+  "type": "MU MISC BUILDINGS",
+  "x": 1044,
+  "y": 2085
+ },
+ {
+  "id": "b74611",
+  "name": "Medical Gas Storage",
+  "code": "42002",
+  "type": "MU MISC BUILDINGS",
+  "x": 954,
+  "y": 2091
+ },
+ {
+  "id": "b68197",
+  "name": "Medical Science Addition",
+  "code": "37146",
+  "type": "MU BUILDINGS",
+  "x": 1116,
+  "y": 1989
+ },
+ {
+  "id": "b69489",
+  "name": "Medical Science Building",
+  "code": "37060",
+  "type": "MU BUILDINGS",
+  "x": 1098,
+  "y": 2061
+ },
+ {
+  "id": "b112628",
+  "name": "Memorial Stadium",
+  "code": "37220",
+  "type": "MU BUILDINGS",
+  "x": 554,
+  "y": 2721
+ },
+ {
+  "id": "b73164",
+  "name": "Memorial Student Union",
+  "code": "37128",
+  "type": "MU BUILDINGS",
+  "x": 1578,
+  "y": 949
+ },
+ {
+  "id": "b72211",
+  "name": "Memorial Union Tower",
+  "code": "37127",
+  "type": "MU BUILDINGS",
+  "x": 1552,
+  "y": 998
+ },
+ {
+  "id": "b158767",
+  "name": "Michael L. Parson Meat Science Edu & Training Lab",
+  "code": "37486",
+  "type": "MU BUILDINGS",
+  "x": 2687,
+  "y": 2476
+ },
+ {
+  "id": "b72521",
+  "name": "Middlebush Hall",
+  "code": "37014",
+  "type": "MU BUILDINGS",
+  "x": 1316,
+  "y": 795
+ },
+ {
+  "id": "b128366",
+  "name": "Missouri Cancer Registry",
+  "code": "37323A",
+  "type": "MU BUILDINGS",
+  "x": 1456,
+  "y": 2430
+ },
+ {
+  "id": "b73575",
+  "name": "Missouri Orthopaedic Institute",
+  "code": "42185",
+  "type": "MU BUILDINGS",
+  "x": 1457,
+  "y": 2641
+ },
+ {
+  "id": "b74711",
+  "name": "Missouri Orthopaedic Institute Addition",
+  "code": "42391",
+  "type": "MU BUILDINGS",
+  "x": 1477,
+  "y": 2713
+ },
+ {
+  "id": "b69833",
+  "name": "Missouri Orthopaedic Institute Bridge",
+  "code": "42015",
+  "type": "MU BUILDINGS",
+  "x": 1449,
+  "y": 2552
+ },
+ {
+  "id": "b68412",
+  "name": "Missouri Psychiatric Center",
+  "code": "42434",
+  "type": "MU BUILDINGS",
+  "x": 991,
+  "y": 2219
+ },
+ {
+  "id": "b71828",
+  "name": "Missouri Theatre",
+  "code": "37395",
+  "type": "MU BUILDINGS",
+  "x": 1165,
+  "y": 236
+ },
+ {
+  "id": "b68936",
+  "name": "Mizzou Arena",
+  "code": "37373",
+  "type": "MU BUILDINGS",
+  "x": 351,
+  "y": 3279
+ },
+ {
+  "id": "b112564",
+  "name": "Mizzou Football Complex",
+  "code": "37527",
+  "type": "MU BUILDINGS",
+  "x": 356,
+  "y": 2815
+ },
+ {
+  "id": "b69230",
+  "name": "Mule Barn",
+  "code": "37625",
+  "type": "MU BUILDINGS",
+  "x": 3041,
+  "y": 1738
+ },
+ {
+  "id": "b68319",
+  "name": "Mumford Hall",
+  "code": "37062",
+  "type": "MU BUILDINGS",
+  "x": 1602,
+  "y": 803
+ },
+ {
+  "id": "b68457",
+  "name": "Museum Support Center",
+  "code": "37007",
+  "type": "MU BUILDINGS",
+  "x": 1736,
+  "y": 3354
+ },
+ {
+  "id": "b73911",
+  "name": "Naka Hall",
+  "code": "37022",
+  "type": "MU BUILDINGS",
+  "x": 682,
+  "y": 690
+ },
+ {
+  "id": "b73731",
+  "name": "National Swine Research & Resource Center",
+  "code": "37058",
+  "type": "MU BUILDINGS",
+  "x": 3236,
+  "y": 2215
+ },
+ {
+  "id": "b70698",
+  "name": "National Swine Sant Pre-treatment Bldg",
+  "code": "37277",
+  "type": "MU MISC BUILDINGS",
+  "x": 3186,
+  "y": 2371
+ },
+ {
+  "id": "b67899",
+  "name": "Neff Hall",
+  "code": "37063",
+  "type": "MU BUILDINGS",
+  "x": 1135,
+  "y": 491
+ },
+ {
+  "id": "b145016",
+  "name": "Neff Hall Utility Structure",
+  "code": "37441",
+  "type": "MU BUILDINGS",
+  "x": 1125,
+  "y": 455
+ },
+ {
+  "id": "b160422",
+  "name": "North Baghouse",
+  "code": "37448",
+  "type": "MU MISC BUILDINGS",
+  "x": 494,
+  "y": 698
+ },
+ {
+  "id": "b158465",
+  "name": "North End Zone Addition, Memorial Stadium",
+  "code": "37557",
+  "type": "MU BUILDINGS",
+  "x": 493,
+  "y": 2520
+ },
+ {
+  "id": "b68452",
+  "name": "North Hall",
+  "code": "37290",
+  "type": "MU BUILDINGS",
+  "x": 424,
+  "y": 2030
+ },
+ {
+  "id": "b160440",
+  "name": "North Pp Stack",
+  "code": "37449",
+  "type": "MISC STRUCTURES",
+  "x": 512,
+  "y": 656
+ },
+ {
+  "id": "b72742",
+  "name": "Office of Animal Resources Building",
+  "code": "37274",
+  "type": "MU BUILDINGS",
+  "x": 3148,
+  "y": 2400
+ },
+ {
+  "id": "b69457",
+  "name": "Old Beef Barn",
+  "code": "37235",
+  "type": "MU BUILDINGS",
+  "x": 1416,
+  "y": 2938
+ },
+ {
+  "id": "b71184",
+  "name": "Parking Structure #7",
+  "code": "37323",
+  "type": "MU BUILDINGS",
+  "x": 1574,
+  "y": 2459
+ },
+ {
+  "id": "b69661",
+  "name": "Patient Care Tower",
+  "code": "42004",
+  "type": "MU BUILDINGS",
+  "x": 1307,
+  "y": 2115
+ },
+ {
+  "id": "b70755",
+  "name": "Patient Centered Care Learning Center",
+  "code": "37484",
+  "type": "MU BUILDINGS",
+  "x": 1003,
+  "y": 1944
+ },
+ {
+  "id": "b72427",
+  "name": "Pershing Hall",
+  "code": "37130",
+  "type": "MU BUILDINGS",
+  "x": 1457,
+  "y": 1998
+ },
+ {
+  "id": "b74102",
+  "name": "Phi Delta Theta",
+  "code": "Frat-PDT",
+  "type": "MU GREEK",
+  "x": 60,
+  "y": 1498
+ },
+ {
+  "id": "b73142",
+  "name": "Phi Kappa Psi",
+  "code": "Frat-PKP",
+  "type": "MU GREEK",
+  "x": 228,
+  "y": 1503
+ },
+ {
+  "id": "b74010",
+  "name": "Phi Kappa Theta",
+  "code": "Frat-PKT",
+  "type": "MU GREEK",
+  "x": 760,
+  "y": 1392
+ },
+ {
+  "id": "b112045",
+  "name": "Phi Kappa Theta",
+  "code": "Frat-PKT",
+  "type": "MU GREEK",
+  "x": 724,
+  "y": 1390
+ },
+ {
+  "id": "b73873",
+  "name": "Phi Mu",
+  "code": "Sor-PMU",
+  "type": "MU GREEK",
+  "x": 550,
+  "y": 1945
+ },
+ {
+  "id": "b71898",
+  "name": "Phi Mu Annex",
+  "code": null,
+  "type": "MU GREEK",
+  "x": 555,
+  "y": 1878
+ },
+ {
+  "id": "b74313",
+  "name": "Physics Building",
+  "code": "37078",
+  "type": "MU BUILDINGS",
+  "x": 1923,
+  "y": 1246
+ },
+ {
+  "id": "b68873",
+  "name": "Pi Beta Phi",
+  "code": "Sor-PBP",
+  "type": "MU GREEK",
+  "x": 649,
+  "y": 1380
+ },
+ {
+  "id": "b74926",
+  "name": "Pi Kappa Alpha",
+  "code": "Frat-PKA",
+  "type": "MU GREEK",
+  "x": 419,
+  "y": 1868
+ },
+ {
+  "id": "b75029",
+  "name": "Pickard Hall",
+  "code": "37015",
+  "type": "MU BUILDINGS",
+  "x": 1158,
+  "y": 694
+ },
+ {
+  "id": "b160412",
+  "name": "Plant's Fuel Rec Bld",
+  "code": "37365",
+  "type": "MU BUILDINGS",
+  "x": 319,
+  "y": 776
+ },
+ {
+  "id": "b72805",
+  "name": "Plaza 900",
+  "code": "37044",
+  "type": "MU BUILDINGS",
+  "x": 1914,
+  "y": 1750
+ },
+ {
+  "id": "b69442",
+  "name": "Poultry Nutrition Building",
+  "code": "37236",
+  "type": "MU BUILDINGS",
+  "x": 3123,
+  "y": 2317
+ },
+ {
+  "id": "b160389",
+  "name": "Power Plant - Gas Compressor Bldg",
+  "code": "37247",
+  "type": "MU BUILDINGS",
+  "x": 513,
+  "y": 697
+ },
+ {
+  "id": "b160388",
+  "name": "Power Plant - Water Treatment",
+  "code": "37225",
+  "type": "MU BUILDINGS",
+  "x": 497,
+  "y": 777
+ },
+ {
+  "id": "b160421",
+  "name": "Power Plant - Water Treatment",
+  "code": "37225",
+  "type": "MU BUILDINGS",
+  "x": 527,
+  "y": 732
+ },
+ {
+  "id": "b160445",
+  "name": "Power Plant - Water Treatment",
+  "code": "37225",
+  "type": "MU BUILDINGS",
+  "x": 566,
+  "y": 715
+ },
+ {
+  "id": "b160454",
+  "name": "Power Plant - Water Treatment",
+  "code": "37225",
+  "type": "MU BUILDINGS",
+  "x": 557,
+  "y": 764
+ },
+ {
+  "id": "b160423",
+  "name": "Power Plant Cooling Towers",
+  "code": "37447",
+  "type": "MISC STRUCTURES",
+  "x": 480,
+  "y": 596
+ },
+ {
+  "id": "b160411",
+  "name": "Power Plant Electric Bldg",
+  "code": "37319",
+  "type": "MU MISC BUILDINGS",
+  "x": 460,
+  "y": 649
+ },
+ {
+  "id": "b160479",
+  "name": "Power Plant Fuel Road Storage",
+  "code": "37520",
+  "type": "MISC STRUCTURES",
+  "x": 322,
+  "y": 642
+ },
+ {
+  "id": "b160477",
+  "name": "Power Plant Scale Shed",
+  "code": "37521",
+  "type": "MISC STRUCTURES",
+  "x": 355,
+  "y": 582
+ },
+ {
+  "id": "b72852",
+  "name": "Providence Pedestrian Bridge",
+  "code": "37150",
+  "type": "MU BUILDINGS",
+  "x": 86,
+  "y": 2557
+ },
+ {
+  "id": "b75287",
+  "name": "Psychology Building",
+  "code": "37375",
+  "type": "MU BUILDINGS",
+  "x": 961,
+  "y": 237
+ },
+ {
+  "id": "b68039",
+  "name": "Raptor Rehab Bldg",
+  "code": "37622",
+  "type": "MU BUILDINGS",
+  "x": 3160,
+  "y": 1548
+ },
+ {
+  "id": "b73976",
+  "name": "Raptor Support",
+  "code": "37624",
+  "type": "MU BUILDINGS",
+  "x": 3113,
+  "y": 1655
+ },
+ {
+  "id": "b69016",
+  "name": "Raptor Work Area",
+  "code": "37629",
+  "type": "MU BUILDINGS",
+  "x": 3117,
+  "y": 1637
+ },
+ {
+  "id": "b74782",
+  "name": "Residence On Francis Quadrangle",
+  "code": "37108",
+  "type": "MU BUILDINGS",
+  "x": 1181,
+  "y": 797
+ },
+ {
+  "id": "b68363",
+  "name": "Respect Hall",
+  "code": "37035",
+  "type": "MU BUILDINGS",
+  "x": 1846,
+  "y": 1874
+ },
+ {
+  "id": "b68390",
+  "name": "Responsibility Hall",
+  "code": "37036",
+  "type": "MU BUILDINGS",
+  "x": 1844,
+  "y": 1974
+ },
+ {
+  "id": "b71780",
+  "name": "Reynolds (donald W.) Alumni Center",
+  "code": "37376",
+  "type": "MU BUILDINGS",
+  "x": 948,
+  "y": 1237
+ },
+ {
+  "id": "b70855",
+  "name": "Rock Quarry Annex 1",
+  "code": "42281",
+  "type": "MU MISC BUILDINGS",
+  "x": 1925,
+  "y": 3058
+ },
+ {
+  "id": "b74791",
+  "name": "Rock Quarry Annex 2",
+  "code": "42282",
+  "type": "MU MISC BUILDINGS",
+  "x": 1942,
+  "y": 3051
+ },
+ {
+  "id": "b72914",
+  "name": "Rock Quarry Annex 3",
+  "code": "42283",
+  "type": "MU MISC BUILDINGS",
+  "x": 1953,
+  "y": 3044
+ },
+ {
+  "id": "b70423",
+  "name": "Rock Quarry Center",
+  "code": "37089",
+  "type": "MU BUILDINGS",
+  "x": 2011,
+  "y": 3173
+ },
+ {
+  "id": "b69313",
+  "name": "Rock Quarry Flammable Storage",
+  "code": "37377",
+  "type": "MU MISC BUILDINGS",
+  "x": 2065,
+  "y": 3263
+ },
+ {
+  "id": "b74571",
+  "name": "Rollins Dining Hall",
+  "code": "37336",
+  "type": "MU BUILDINGS",
+  "x": 1877,
+  "y": 1600
+ },
+ {
+  "id": "b75064",
+  "name": "Rothwell Gym",
+  "code": "37068",
+  "type": "MU BUILDINGS",
+  "x": 1490,
+  "y": 1640
+ },
+ {
+  "id": "b110125",
+  "name": "Roy Blunt Nextgen Precision Health Building",
+  "code": "37532",
+  "type": "MU BUILDINGS",
+  "x": 1696,
+  "y": 2217
+ },
+ {
+  "id": "b68711",
+  "name": "Rrc Aqueous Storage",
+  "code": "37034",
+  "type": "MU BUILDINGS",
+  "x": 3091,
+  "y": 2531
+ },
+ {
+  "id": "b71706",
+  "name": "Rrc Chemical Recycling",
+  "code": "37083",
+  "type": "MU BUILDINGS",
+  "x": 3132,
+  "y": 2447
+ },
+ {
+  "id": "b71711",
+  "name": "Rrc Flammable Storage",
+  "code": "37005",
+  "type": "MU BUILDINGS",
+  "x": 3103,
+  "y": 2526
+ },
+ {
+  "id": "b73727",
+  "name": "Rrc Incinerator 1991",
+  "code": "37383",
+  "type": "MU BUILDINGS",
+  "x": 3080,
+  "y": 2468
+ },
+ {
+  "id": "b75602",
+  "name": "Rrc Lowlevel Radioactive Waste Storage",
+  "code": "37347",
+  "type": "MU BUILDINGS",
+  "x": 3160,
+  "y": 2490
+ },
+ {
+  "id": "b75601",
+  "name": "Rrc Materials Storage",
+  "code": "37271",
+  "type": "MU BUILDINGS",
+  "x": 3080,
+  "y": 2495
+ },
+ {
+  "id": "b71712",
+  "name": "Rrc Solids Storage",
+  "code": "37009",
+  "type": "MU BUILDINGS",
+  "x": 3095,
+  "y": 2492
+ },
+ {
+  "id": "b73725",
+  "name": "Rrc Trailer",
+  "code": "37084",
+  "type": "MU BUILDINGS",
+  "x": 3110,
+  "y": 2457
+ },
+ {
+  "id": "b69420",
+  "name": "Sanborn Field Building",
+  "code": "37016",
+  "type": "MU BUILDINGS",
+  "x": 3207,
+  "y": 2315
+ },
+ {
+  "id": "b68335",
+  "name": "Schlundt Annex",
+  "code": "37072",
+  "type": "MU BUILDINGS",
+  "x": 1952,
+  "y": 1037
+ },
+ {
+  "id": "b74269",
+  "name": "Schlundt Hall",
+  "code": "37071",
+  "type": "MU BUILDINGS",
+  "x": 1884,
+  "y": 1023
+ },
+ {
+  "id": "b74133",
+  "name": "School of Nursing",
+  "code": "37538",
+  "type": "MU BUILDINGS",
+  "x": 1195,
+  "y": 1980
+ },
+ {
+  "id": "b70922",
+  "name": "Schurz Hall",
+  "code": "37132",
+  "type": "MU BUILDINGS",
+  "x": 2124,
+  "y": 1909
+ },
+ {
+  "id": "b72981",
+  "name": "Schurz Lobby",
+  "code": "37283",
+  "type": "MU BUILDINGS",
+  "x": 2124,
+  "y": 1863
+ },
+ {
+  "id": "b70328",
+  "name": "Schweitzer Addition",
+  "code": "37316",
+  "type": "MU BUILDINGS",
+  "x": 1958,
+  "y": 972
+ },
+ {
+  "id": "b69491",
+  "name": "Schweitzer Hall",
+  "code": "37073",
+  "type": "MU BUILDINGS",
+  "x": 1954,
+  "y": 907
+ },
+ {
+  "id": "b72277",
+  "name": "Sears Plant Growth Facility",
+  "code": "37393",
+  "type": "MU BUILDINGS",
+  "x": 1732,
+  "y": 1132
+ },
+ {
+  "id": "b68079",
+  "name": "Sigma Chi",
+  "code": "Frat-SC",
+  "type": "MU GREEK",
+  "x": 2124,
+  "y": 828
+ },
+ {
+  "id": "b72934",
+  "name": "Sigma Kappa",
+  "code": "Frat-PiKP",
+  "type": "MU GREEK",
+  "x": 574,
+  "y": 1768
+ },
+ {
+  "id": "b71014",
+  "name": "Sigma Nu",
+  "code": "Frat-SN",
+  "type": "MU GREEK",
+  "x": 2091,
+  "y": 1324
+ },
+ {
+  "id": "b72140",
+  "name": "Sigma Phi Epsilon",
+  "code": "Frat-SPE",
+  "type": "MU GREEK",
+  "x": 451,
+  "y": 1936
+ },
+ {
+  "id": "b70836",
+  "name": "Sigma Pi",
+  "code": "Frat-DTD",
+  "type": "MU GREEK",
+  "x": 546,
+  "y": 1485
+ },
+ {
+  "id": "b160448",
+  "name": "Silo #1",
+  "code": "37546",
+  "type": "MISC STRUCTURES",
+  "x": 360,
+  "y": 756
+ },
+ {
+  "id": "b160469",
+  "name": "Silo #2",
+  "code": "37547",
+  "type": "MISC STRUCTURES",
+  "x": 373,
+  "y": 770
+ },
+ {
+  "id": "b160432",
+  "name": "Silo #3",
+  "code": "37548",
+  "type": "MISC STRUCTURES",
+  "x": 386,
+  "y": 757
+ },
+ {
+  "id": "b160408",
+  "name": "Silo #4",
+  "code": "37549",
+  "type": "MISC STRUCTURES",
+  "x": 400,
+  "y": 771
+ },
+ {
+  "id": "b160459",
+  "name": "Silo #5",
+  "code": "37550",
+  "type": "MISC STRUCTURES",
+  "x": 413,
+  "y": 757
+ },
+ {
+  "id": "b98936",
+  "name": "Sinquefield Music Center",
+  "code": "37510",
+  "type": "MU BUILDINGS",
+  "x": 1564,
+  "y": 664
+ },
+ {
+  "id": "b85485",
+  "name": "Softball Stadium",
+  "code": "37499",
+  "type": "MU BUILDINGS",
+  "x": 1084,
+  "y": 3037
+ },
+ {
+  "id": "b85486",
+  "name": "Softball Stadium Mech. Bldg",
+  "code": "37516",
+  "type": "MU BUILDINGS",
+  "x": 992,
+  "y": 2963
+ },
+ {
+  "id": "b85487",
+  "name": "Softball Stadium Ticket Office",
+  "code": "37515",
+  "type": "MU BUILDINGS",
+  "x": 1112,
+  "y": 3102
+ },
+ {
+  "id": "b73761",
+  "name": "Soiled Linen Storage Building",
+  "code": "42005",
+  "type": "MU MISC BUILDINGS",
+  "x": 1037,
+  "y": 2182
+ },
+ {
+  "id": "b69166",
+  "name": "South Hall",
+  "code": "37292",
+  "type": "MU BUILDINGS",
+  "x": 411,
+  "y": 2200
+ },
+ {
+  "id": "b69728",
+  "name": "Stadium Road Substation",
+  "code": "37369",
+  "type": "MU MISC BUILDINGS",
+  "x": 1398,
+  "y": 2412
+ },
+ {
+  "id": "b68878",
+  "name": "Stankowski Fieldhouse",
+  "code": "37177",
+  "type": "MU BUILDINGS",
+  "x": 1160,
+  "y": 1669
+ },
+ {
+  "id": "b75178",
+  "name": "Stanley Hall",
+  "code": "37076",
+  "type": "MU BUILDINGS",
+  "x": 1727,
+  "y": 1060
+ },
+ {
+  "id": "b74235",
+  "name": "Stanley Hall Addition",
+  "code": "37233",
+  "type": "MU BUILDINGS",
+  "x": 1679,
+  "y": 1070
+ },
+ {
+  "id": "b74026",
+  "name": "Steam Bldg for Greenhouse 18 & 19",
+  "code": "37322",
+  "type": "MU MISC BUILDINGS",
+  "x": 2446,
+  "y": 2078
+ },
+ {
+  "id": "b72265",
+  "name": "Stephens Hall",
+  "code": "37077",
+  "type": "MU BUILDINGS",
+  "x": 1966,
+  "y": 832
+ },
+ {
+  "id": "b133805",
+  "name": "Stephens Indoor Facility",
+  "code": "37542",
+  "type": "MU BUILDINGS",
+  "x": 138,
+  "y": 2860
+ },
+ {
+  "id": "b98306",
+  "name": "Stewart Hall",
+  "code": "37064",
+  "type": "MU BUILDINGS",
+  "x": 1739,
+  "y": 966
+ },
+ {
+  "id": "b71204",
+  "name": "Strickland Hall",
+  "code": "37258",
+  "type": "MU BUILDINGS",
+  "x": 1168,
+  "y": 1434
+ },
+ {
+  "id": "b73925",
+  "name": "Student Recreation Addition",
+  "code": "37151",
+  "type": "MU BUILDINGS",
+  "x": 1380,
+  "y": 1697
+ },
+ {
+  "id": "b74185",
+  "name": "Student Recreation Area",
+  "code": null,
+  "type": "MISC STRUCTURES",
+  "x": 1383,
+  "y": 1532
+ },
+ {
+  "id": "b74425",
+  "name": "Student Recreation Area",
+  "code": null,
+  "type": "MISC STRUCTURES",
+  "x": 1347,
+  "y": 1531
+ },
+ {
+  "id": "b69322",
+  "name": "Student Recreation Center",
+  "code": "37172",
+  "type": "MU BUILDINGS",
+  "x": 1281,
+  "y": 1642
+ },
+ {
+  "id": "b71144",
+  "name": "Student Success Center",
+  "code": "37004",
+  "type": "MU BUILDINGS",
+  "x": 1346,
+  "y": 950
+ },
+ {
+  "id": "b72126",
+  "name": "Swallow Hall",
+  "code": "37396",
+  "type": "MU BUILDINGS",
+  "x": 1153,
+  "y": 871
+ },
+ {
+  "id": "b75047",
+  "name": "Switzler Hall",
+  "code": "37327",
+  "type": "MU BUILDINGS",
+  "x": 956,
+  "y": 687
+ },
+ {
+  "id": "b151410",
+  "name": "Swizler",
+  "code": null,
+  "type": "MISC STRUCTURES",
+  "x": 767,
+  "y": 667
+ },
+ {
+  "id": "b160404",
+  "name": "Tank",
+  "code": "37551",
+  "type": "MISC STRUCTURES",
+  "x": 417,
+  "y": 773
+ },
+ {
+  "id": "b75157",
+  "name": "Tara Apartments Bldg 1",
+  "code": "37294",
+  "type": "MU BUILDINGS",
+  "x": 2614,
+  "y": 2849
+ },
+ {
+  "id": "b72233",
+  "name": "Tara Apartments Bldg 10",
+  "code": "37304",
+  "type": "MU BUILDINGS",
+  "x": 2774,
+  "y": 3015
+ },
+ {
+  "id": "b70266",
+  "name": "Tara Apartments Bldg 11",
+  "code": "37305",
+  "type": "MU BUILDINGS",
+  "x": 2735,
+  "y": 3008
+ },
+ {
+  "id": "b74213",
+  "name": "Tara Apartments Bldg 12",
+  "code": "37306",
+  "type": "MU BUILDINGS",
+  "x": 2525,
+  "y": 2863
+ },
+ {
+  "id": "b72236",
+  "name": "Tara Apartments Bldg 13",
+  "code": "37307",
+  "type": "MU BUILDINGS",
+  "x": 2484,
+  "y": 2863
+ },
+ {
+  "id": "b75158",
+  "name": "Tara Apartments Bldg 14",
+  "code": "37308",
+  "type": "MU BUILDINGS",
+  "x": 2375,
+  "y": 2875
+ },
+ {
+  "id": "b69262",
+  "name": "Tara Apartments Bldg 15",
+  "code": "37309",
+  "type": "MU BUILDINGS",
+  "x": 2450,
+  "y": 2804
+ },
+ {
+  "id": "b73255",
+  "name": "Tara Apartments Bldg 16",
+  "code": "37310",
+  "type": "MU BUILDINGS",
+  "x": 2439,
+  "y": 2737
+ },
+ {
+  "id": "b73254",
+  "name": "Tara Apartments Bldg 2",
+  "code": "37295",
+  "type": "MU BUILDINGS",
+  "x": 2568,
+  "y": 2900
+ },
+ {
+  "id": "b72234",
+  "name": "Tara Apartments Bldg 3",
+  "code": "37296",
+  "type": "MU BUILDINGS",
+  "x": 2512,
+  "y": 2918
+ },
+ {
+  "id": "b75155",
+  "name": "Tara Apartments Bldg 4",
+  "code": "37297",
+  "type": "MU BUILDINGS",
+  "x": 2431,
+  "y": 2926
+ },
+ {
+  "id": "b71234",
+  "name": "Tara Apartments Bldg 5",
+  "code": "37298",
+  "type": "MU BUILDINGS",
+  "x": 2528,
+  "y": 2981
+ },
+ {
+  "id": "b74212",
+  "name": "Tara Apartments Bldg 6",
+  "code": "37299",
+  "type": "MU BUILDINGS",
+  "x": 2636,
+  "y": 3009
+ },
+ {
+  "id": "b74214",
+  "name": "Tara Apartments Bldg 7",
+  "code": "37300",
+  "type": "MU BUILDINGS",
+  "x": 2797,
+  "y": 2880
+ },
+ {
+  "id": "b69263",
+  "name": "Tara Apartments Bldg 8",
+  "code": "37302",
+  "type": "MU BUILDINGS",
+  "x": 2809,
+  "y": 2912
+ },
+ {
+  "id": "b68960",
+  "name": "Tara Apartments Bldg 9",
+  "code": "37303",
+  "type": "MU BUILDINGS",
+  "x": 2842,
+  "y": 2967
+ },
+ {
+  "id": "b72235",
+  "name": "Tara Apartments Carport",
+  "code": "99999",
+  "type": "MU MISC BUILDINGS",
+  "x": 2482,
+  "y": 2794
+ },
+ {
+  "id": "b73000",
+  "name": "Tara Apartments Maintenance",
+  "code": "37314",
+  "type": "MU BUILDINGS",
+  "x": 2684,
+  "y": 2960
+ },
+ {
+  "id": "b74211",
+  "name": "Tara Apartments Office",
+  "code": "37312",
+  "type": "MU BUILDINGS",
+  "x": 2693,
+  "y": 2915
+ },
+ {
+  "id": "b70267",
+  "name": "Tara Apartments Shop",
+  "code": "37315",
+  "type": "MU BUILDINGS",
+  "x": 2818,
+  "y": 3037
+ },
+ {
+  "id": "b70153",
+  "name": "Tate Hall",
+  "code": "37326",
+  "type": "MU BUILDINGS",
+  "x": 1152,
+  "y": 1055
+ },
+ {
+  "id": "b73769",
+  "name": "Tau Kappa Epsilon",
+  "code": "Frat-PKT",
+  "type": "MU GREEK",
+  "x": 844,
+  "y": 1407
+ },
+ {
+  "id": "b73744",
+  "name": "Tau Kappa Epsilon",
+  "code": "37519",
+  "type": "MU GREEK",
+  "x": 587,
+  "y": 1381
+ },
+ {
+  "id": "b70695",
+  "name": "Telecom",
+  "code": "37142",
+  "type": "MU BUILDINGS",
+  "x": 2085,
+  "y": 2074
+ },
+ {
+  "id": "b72748",
+  "name": "Telecom North Switch Node",
+  "code": "37346",
+  "type": "MU MISC BUILDINGS",
+  "x": 1626,
+  "y": 568
+ },
+ {
+  "id": "b70164",
+  "name": "Theta Chi",
+  "code": "Frat-LCA",
+  "type": "MU GREEK",
+  "x": 137,
+  "y": 758
+ },
+ {
+  "id": "b71402",
+  "name": "Tiger Avenue Parking Structure",
+  "code": "37179",
+  "type": "MU BUILDINGS",
+  "x": 868,
+  "y": 2188
+ },
+ {
+  "id": "b112571",
+  "name": "Tiger Performance Complex",
+  "code": "37351",
+  "type": "MU BUILDINGS",
+  "x": 312,
+  "y": 3005
+ },
+ {
+  "id": "b75030",
+  "name": "Townsend Hall",
+  "code": "37021",
+  "type": "MU BUILDINGS",
+  "x": 873,
+  "y": 1032
+ },
+ {
+  "id": "b71390",
+  "name": "Trowbridge Center",
+  "code": "37137",
+  "type": "MU BUILDINGS",
+  "x": 2647,
+  "y": 2365
+ },
+ {
+  "id": "b75208",
+  "name": "Tucker Hall",
+  "code": "37251",
+  "type": "MU BUILDINGS",
+  "x": 1701,
+  "y": 1244
+ },
+ {
+  "id": "b74262",
+  "name": "Turner Avenue Parking Garage",
+  "code": "37378",
+  "type": "MU BUILDINGS",
+  "x": 776,
+  "y": 1216
+ },
+ {
+  "id": "b68456",
+  "name": "University Avenue Parking Structure",
+  "code": "37165",
+  "type": "MU BUILDINGS",
+  "x": 1754,
+  "y": 625
+ },
+ {
+  "id": "b71428",
+  "name": "University Garage",
+  "code": "37250",
+  "type": "MU BUILDINGS",
+  "x": 1421,
+  "y": 3045
+ },
+ {
+  "id": "b69796",
+  "name": "Vet Med Ambulatory Teaching Facility",
+  "code": "37492",
+  "type": "MU BUILDINGS",
+  "x": 2590,
+  "y": 2015
+ },
+ {
+  "id": "b70015",
+  "name": "Vet Med Bldg #08",
+  "code": "37628",
+  "type": "MU MISC BUILDINGS",
+  "x": 3301,
+  "y": 1737
+ },
+ {
+  "id": "b68232",
+  "name": "Vet Med Hay Barn",
+  "code": "37621",
+  "type": "MU MISC BUILDINGS",
+  "x": 3062,
+  "y": 1580
+ },
+ {
+  "id": "b68081",
+  "name": "Vet Med Research Annex",
+  "code": "37627",
+  "type": "MU BUILDINGS",
+  "x": 3142,
+  "y": 1694
+ },
+ {
+  "id": "b73033",
+  "name": "Vet Med Storage Bldg #03",
+  "code": "37623",
+  "type": "MU MISC BUILDINGS",
+  "x": 3097,
+  "y": 1633
+ },
+ {
+  "id": "b71203",
+  "name": "Vet Medical Mri Building",
+  "code": "37267",
+  "type": "MU BUILDINGS",
+  "x": 2702,
+  "y": 1879
+ },
+ {
+  "id": "b69029",
+  "name": "Vet Medical Temp Building #1",
+  "code": "37265",
+  "type": "MU BUILDINGS",
+  "x": 2664,
+  "y": 1836
+ },
+ {
+  "id": "b73039",
+  "name": "Vet Medical Temp Building #2",
+  "code": "37266",
+  "type": "MU BUILDINGS",
+  "x": 2691,
+  "y": 1837
+ },
+ {
+  "id": "b73283",
+  "name": "Veterinary Medicine East",
+  "code": "37099",
+  "type": "MU BUILDINGS",
+  "x": 2704,
+  "y": 1667
+ },
+ {
+  "id": "b75240",
+  "name": "Veterinary Medicine West",
+  "code": "37229",
+  "type": "MU BUILDINGS",
+  "x": 2621,
+  "y": 1682
+ },
+ {
+  "id": "b68014",
+  "name": "Virginia Avenue Parking Garage",
+  "code": "37131",
+  "type": "MU BUILDINGS",
+  "x": 1634,
+  "y": 1923
+ },
+ {
+  "id": "b75032",
+  "name": "Walter Williams Hall",
+  "code": "37101",
+  "type": "MU BUILDINGS",
+  "x": 1178,
+  "y": 538
+ },
+ {
+  "id": "b71251",
+  "name": "Waters Hall",
+  "code": "37102",
+  "type": "MU BUILDINGS",
+  "x": 1729,
+  "y": 833
+ },
+ {
+  "id": "b160478",
+  "name": "Weigh Scales",
+  "code": "37533",
+  "type": "MISC STRUCTURES",
+  "x": 372,
+  "y": 582
+ },
+ {
+  "id": "b75605",
+  "name": "Well - East",
+  "code": "37245",
+  "type": "MU MISC BUILDINGS",
+  "x": 2787,
+  "y": 1539
+ },
+ {
+  "id": "b68703",
+  "name": "Well - North",
+  "code": "37384",
+  "type": "MU MISC BUILDINGS",
+  "x": 1655,
+  "y": 560
+ },
+ {
+  "id": "b73722",
+  "name": "Well - South",
+  "code": "37222",
+  "type": "MU MISC BUILDINGS",
+  "x": 1491,
+  "y": 2862
+ },
+ {
+  "id": "b160456",
+  "name": "Well - West",
+  "code": "37249",
+  "type": "MU MISC BUILDINGS",
+  "x": 474,
+  "y": 719
+ },
+ {
+  "id": "b68877",
+  "name": "Wg6",
+  "code": null,
+  "type": "MISC STRUCTURES",
+  "x": 766,
+  "y": 2218
+ },
+ {
+  "id": "b71252",
+  "name": "Whitten Hall",
+  "code": "37103",
+  "type": "MU BUILDINGS",
+  "x": 1567,
+  "y": 868
+ },
+ {
+  "id": "b68408",
+  "name": "William C. Stringer Wing",
+  "code": "37368",
+  "type": "MU BUILDINGS",
+  "x": 2356,
+  "y": 1598
+ },
+ {
+  "id": "b68972",
+  "name": "Wolpers Hall",
+  "code": "37481",
+  "type": "MU BUILDINGS",
+  "x": 1662,
+  "y": 1632
+ },
+ {
+  "id": "b71849",
+  "name": "Zeta Beta Tau",
+  "code": "Frat-SP",
+  "type": "MU GREEK",
+  "x": 452,
+  "y": 1557
+ },
+ {
+  "id": "b74063",
+  "name": "Zeta Tau Alpha",
+  "code": "Sor-ZTA",
+  "type": "MU GREEK",
+  "x": 732,
+  "y": 1807
+ }
+]
