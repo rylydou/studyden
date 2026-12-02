@@ -1,156 +1,174 @@
 # Study Den
 
-A web app for finding a place to study on campus and people to study with:
+A web app for finding a place to study on the Mizzou campus and people to study with.
 
-- **Study spot map:** students add study spots on a campus map and report how busy, noisy, and available amenities like charging and TVs.
-- **Meetups:** students and tutors schedule study meetups at a spot, tagged with courses, and RSVP to meetups for the courses they take or tutor.
+- **Study spot map:** Students add study spots to a campus map and list each spot's amenities. They also report how busy and noisy a spot is and how many seats are open.
+- **Study group meetups:** Students and tutors schedule study meetups at a spot for one or more courses. Users see the meetups for the courses they take or tutor, and RSVP to them.
 
-Made for my database class (`2026FS-CMP_SC-3380-01`) at Mizzou.
+This is my Phase 3 project for CMP_SC 3380 (`2026FS-CMP_SC-3380-01`). It will be live at [studyden.ryly.dev](https://studyden.ryly.dev).
 
-## Tech Stack
+## Tech stack
 
-- Database: MySQL 8 via the `mysql2` driver
-- Language: Typescript
-- Frontend & Backend: SvelteKit 3
-- Runtime & Package manager: Bun
-- UI Design: DaisyUI, Tailwind CSS, Material Symbols
+- Database: MySQL 8.4, queried with handwritten SQL through the `mysql2` driver (no ORM)
+- Language: TypeScript
+- Frontend and backend: SvelteKit 3 with Svelte 5
+- Runtime and package manager: Bun
+- UI: Tailwind CSS, DaisyUI and Material Symbols
 - Deployment: Docker Compose
+- Hosting: Truenas on my homelab
 
----
+## Grading guide
 
-## Setup
+| Phase 3 requirement | Where to find it |
+|---|---|
+| Schema implemented in MySQL | [`db/schema.sql`](db/schema.sql) creates all 9 tables and the `STUDY_SPOT_SUMMARY` view, with every PK, FK, `NOT NULL`, `UNIQUE` and `CHECK` |
+| Every relation in 3NF | [Normal forms](#normal-forms) |
+| Synthetic data | [`db/seed.sql`](db/seed.sql), described in [Seed data](#seed-data) |
+| App runs the Phase 2 functions | [Phase 2 functions](#phase-2-functions) maps each function to its SQL and its page |
+| Setup and deployment | **Live at [studyden.ryly.dev](https://studyden.ryly.dev)** or [Run it locally](#run-it-locally) |
 
-### 1. Install the requirements
+Changes since the Phase 2 schema are listed in [Schema changes](#schema-changes-since-phase-2).
 
-- [Bun](https://bun.sh) 1.2 or newer
-- [Docker](https://www.docker.com/products/docker-desktop/) with Compose. MySQL runs in a container (`mysql:8.4`), so you don't install it.
+## Run it locally
 
-### 2. Configure
+You only need [Docker](https://www.docker.com/products/docker-desktop/) with Compose. MySQL and the app both run in containers.
 
 ```sh
 cp .env.example .env
 ```
 
-| Variable | Required | Meaning |
-|---|---|---|
-| `DB_PASSWORD` | yes | Password for the MySQL user `study_spots`. Generate one with `openssl rand -hex 24`. |
-| `DATABASE_URL` | for `bun run dev` | `mysql://study_spots:<DB_PASSWORD>@localhost:3306/study_spots`. The app container builds its own URL from `DB_PASSWORD`. |
-| `SESSION_SECRET` | yes | Signs the login cookies. Generate one with `openssl rand -hex 32`. |
-| `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | no | Turn on "Continue with Discord". If they're unset, only guest login is shown. |
-| `ORIGIN` | for deploying | The public URL of the Docker app. Defaults to `http://localhost:3000`. |
+In `.env`, set `DB_PASSWORD` and `SESSION_SECRET` to random strings. You can generate them with `openssl rand -hex 24`. Then start MySQL and the app:
 
-**Discord login (optional):**
-1. In the [Discord Developer Portal](https://discord.com/developers/applications), create an application.
-2. Under **OAuth2**, copy the Client ID and Client Secret into `.env`.
-3. Add each redirect URL you use: `http://localhost:5173/auth/discord/callback` (dev), `http://localhost:3000/auth/discord/callback` (Docker), or `<ORIGIN>/auth/discord/callback` in production.
+```sh
+docker compose up -d --build
+```
 
-### 3. Start the database
+Open http://localhost:3000, click **Log in**, then **Log in as guest**. Guest accounts can use every feature. Discord login only appears if you configure it ([Discord login](#discord-login-optional)).
+
+The first start creates the `study_spots` database, then runs `db/schema.sql` and `db/seed.sql`. The data stays in a Docker volume between restarts. If port 3000 or 3306 is already in use, set `APP_PORT` or `DB_PORT` in `.env`.
+
+### Development mode
+
+Development mode prints every SQL statement the app runs, with its parameters, which is useful for checking the queries. It needs [Bun](https://bun.sh) 1.2 or newer. Set `DATABASE_URL` in `.env` with the same password as `DB_PASSWORD`, then run:
 
 ```sh
 bun install
-bun run db:up # docker compose up -d --wait db
+bun run db:up   # starts only MySQL
+bun run dev     # http://localhost:5173
 ```
 
-The first start creates the `study_spots` database and runs `db/schema.sql` and `db/seed.sql`. The data stays in a Docker volume between restarts.
+### Database commands
 
 | Command | What it does |
 |---|---|
-| `bun run db:reset` | Reruns `db/schema.sql` and `db/seed.sql`: drops the database and starts over. |
-| `bun run db:shell` | Opens a `mysql` prompt on `study_spots`, for running queries during the demo. |
-| `docker compose down -v` | Stops everything and deletes the data. The next start re-seeds. |
+| `bun run db:shell` | Opens a `mysql` prompt on `study_spots` inside the container |
+| `bun run db:reset` | Drops the database and reruns `db/schema.sql` and `db/seed.sql` |
+| `docker compose down -v` | Stops everything and deletes the data. The next start loads the seed again. |
 
-All dates and times are campus time (America/Chicago). The container's clock is set to that zone, and the app also sets every connection to it, so `NOW()` means "now on campus".
+`db:shell` and `db:reset` work without Bun too. Run `./db/mysql.sh study_spots`, or `cat db/schema.sql db/seed.sql | ./db/mysql.sh`.
 
-### 4. Run
+All dates and times are campus time (America/Chicago). The MySQL container's clock uses that zone, and the app sets it on every connection, so `NOW()` returns the current time on campus.
 
-```sh
-bun run dev # Open in you're browser: http://localhost:5173
-```
+### Environment variables
 
-In development, the terminal prints every SQL statement the app runs, together with its parameters.
+| Variable | Required | Meaning |
+|---|---|---|
+| `DB_PASSWORD` | yes | Password for the MySQL user `study_spots` |
+| `SESSION_SECRET` | yes | Signs the login cookies |
+| `DATABASE_URL` | dev mode only | `mysql://study_spots:<DB_PASSWORD>@localhost:3306/study_spots`. The Docker app builds its own from `DB_PASSWORD`. |
+| `DISCORD_CLIENT_ID`, `DISCORD_CLIENT_SECRET` | no | Turn on Discord login |
+| `ORIGIN` | public deploys | The app's public URL, such as `https://studyden.ryly.dev`. Defaults to `http://localhost:3000`. |
 
-### Deploy with Docker
+### Discord login (optional)
 
-```sh
-docker compose up -d --build # MySQL + the app on http://localhost:3000
-```
+1. Create an application in the [Discord Developer Portal](https://discord.com/developers/applications).
+2. Under **OAuth2**, copy the Client ID and Client Secret into `.env`.
+3. Add a redirect URL for each way you run the app: `http://localhost:3000/auth/discord/callback` for Docker, `http://localhost:5173/auth/discord/callback` for dev mode, or `<ORIGIN>/auth/discord/callback` for a public deploy.
 
-The `app` service is built from the `Dockerfile` (SvelteKit's Node adapter, run with Bun) and starts once MySQL is healthy. On a server, set `ORIGIN` in `.env` to the public URL (for SvelteKit's CSRF check and the Discord redirect), and put HTTPS in front of port 3000 with a reverse proxy. MySQL only listens on the server's localhost. `APP_PORT` and `DB_PORT` change the published ports.
+### Deploying publicly
 
----
+Run the same `docker compose up -d --build` on the server and set `ORIGIN` to the public URL. SvelteKit uses it for its CSRF check, and Discord login uses it for the redirect. Put a reverse proxy with HTTPS in front of port 3000. MySQL only listens on the server's localhost.
 
 ## Logging in
 
-- **Discord:** the first sign-in asks, in the account dialog, for a first and last name and (optionally) courses, then creates a `USER` row with a positive `ID` and the account's `Discord_id`.
-- **Guest:** no account needed. It creates a `USER` row with a **negative** `ID` and `Discord_id = NULL`. A guest can do everything a Discord user can, but can't log back in after logging out.
-- The seed data includes 18 users with made-up Discord IDs. You can't log in as them, but their reports, RSVPs and courses fill the app.
+| Account | How it's stored |
+|---|---|
+| Discord | The first sign-in asks for a name and, optionally, courses. It creates a `USER` row with a positive `ID` and the account's `Discord_id`. |
+| Guest | Asks for an optional name and courses. It creates a `USER` row with a negative `ID` and `Discord_id = NULL`. A guest can't log back in after logging out. |
 
-## What the seed data contains
+The seed data has 18 users with made-up Discord IDs. Nobody can log in as them, but their reports, RSVPs and courses fill the app.
 
-`db/seed.sql` is generated by `bun run db:generate-seed` (`db/generate-seed.ts`, deterministic):
+## Phase 2 functions
 
-| Table | Rows | Source |
-|---|---|---|
-| COURSE | 4,100 | Snapshot of the public myZou class search, Spring 2027. 40 codes with unusual formats are skipped. |
-| STUDY_SPOT | 24 | Real buildings (Ellis Library, MU Student Center, Lafferre, Naka, Cornell…), placed at the building's location on the map |
-| USER | 20 | 18 synthetic Discord users and 2 guests |
-| MEETUP / SUBJECTS / ATTENDING | 26 / 31 / 86 | 20 upcoming meetups and 6 past ones. Dates are relative to `CURDATE()`, so they stay upcoming. |
-| CROWD_REPORT | 220 | Spread over the last 45 days. About 15% are older than 30 days, so the "recent" window visibly matters. |
-
-The generator needs the class snapshot (`~/Code/Mizzou Classes/27SP/classes.json`, or pass a path as an argument). The committed `seed.sql` doesn't.
-
-## The campus map
-
-The map is drawn in the browser on a `<canvas>` from `static/campus-map.json`: the University's public GIS layers behind [map.missouri.edu](https://map.missouri.edu/arcgis/apps/instant/sidebar/index.html?appid=92c9e7d5b70e43fb807feea86815f294) (buildings, streets, walkways, parking and green space), simplified and projected by the Python scripts in `scripts/`. To rebuild it, run `bun run map:download` and then `bun run map:build`, which writes `static/campus-map.json` and `src/lib/server/buildings.json`. Map space is 3750×3500 units, and 1 unit is 2 ft. `STUDY_SPOT.X` and `STUDY_SPOT.Y` are coordinates in this space.
-
-Every page shows in a panel over the map (`src/routes/+layout.svelte`). Buildings are colored by the average busyness of their spots. Clicking a building selects it (the `building` filter of Function 3), zooms to it, shows its spots, and opens a menu to rate a spot, add one at that point, or schedule a meetup there (even in a building with no spots yet: the meetup form adds the spot).
-
----
-
-## Where each Phase 2 function lives
-
-The SQL for each function is in `src/lib/server/queries/`. Comments mark the numbered steps from the Phase 2 pseudocode.
+The SQL is in `src/lib/server/queries/`. Comments in each function mark the numbered steps from the Phase 2 pseudocode.
 
 | Phase 2 function | SQL | Page |
 |---|---|---|
-| 1. Add_or_edit_study_spot | `queries/spots.ts` → `saveSpot` (transaction) | `/spots/new`, `/spots/[id]/edit` |
-| 2. Submit_crowd_report | `queries/spots.ts` → `submitReport` | `/spots/[id]` |
-| 3. Search_study_spots | `queries/spots.ts` → `searchSpots`, view `STUDY_SPOT_SUMMARY` | `/` (filters, selected building); `+layout.server.ts` (every spot, for the map) |
-| 4. Sign_in_with_Discord | `queries/users.ts` → `findUserByDiscordId`, `createDiscordUser` | `/login`, `/auth/discord/*`, `/signup` |
-| 5. Update_account | `queries/users.ts` → `updateAccount` (transaction) | `/account` (the account dialog) |
-| 6. Create_meetup | `queries/meetups.ts` → `createMeetup` (transaction; inserts a new `STUDY_SPOT` first when the meetup is at a new spot) | `/meetups/new` |
-| 7. List_meetups_for_my_courses | `queries/meetups.ts` → `meetupsForMyCourses` | `/meetups` |
-| 8. RSVP_to_meetup | `queries/meetups.ts` → `rsvp`, `cancelRsvp` | `/meetups`, `/meetups/[id]` |
+| 1. Add_or_edit_study_spot | `spots.ts` → `saveSpot` (transaction) | `/spots/new`, `/spots/[id]/edit` |
+| 2. Submit_crowd_report | `spots.ts` → `submitReport` | `/spots/[id]` |
+| 3. Search_study_spots | `spots.ts` → `searchSpots`, using the view `STUDY_SPOT_SUMMARY` | `/` (filters and the selected building) |
+| 4. Sign_in_with_Discord | `users.ts` → `findUserByDiscordId`, `createDiscordUser` | `/login`, `/auth/discord`, `/signup` |
+| 5. Update_account | `users.ts` → `updateAccount` (transaction) | `/account` (the account dialog) |
+| 6. Create_meetup | `meetups.ts` → `createMeetup` (transaction that also inserts a new `STUDY_SPOT` when needed) | `/meetups/new` |
+| 7. List_meetups_for_my_courses | `meetups.ts` → `meetupsForMyCourses` | `/meetups` |
+| 8. RSVP_to_meetup | `meetups.ts` → `rsvp`, `cancelRsvp` | `/meetups`, `/meetups/[id]` |
 
-Other files:
-- `db/schema.sql`: DDL for all 9 relations and the view, with every PK, FK (with `ON DELETE` / `ON UPDATE`), `NOT NULL`, `UNIQUE` and `CHECK`.
-- `src/lib/server/db.ts`: the connection pool, transactions, time zone setup, and the SQL log.
-- `queries/users.ts` → `searchCourses` (`/api/courses`): the fuzzy course search behind the course pickers. It ranks matches with `LIKE` alone: code prefix ignoring spaces and underscores, then title prefix, then every word, then the typed letters in order.
+Every page opens in a panel over the campus map. Clicking a building selects it as the building filter for Function 3 and lists its spots. It also opens a menu to report on a spot, add a spot at that point, or schedule a meetup there.
 
-## Changes from the Phase 2 schema
+Other SQL worth reading:
+
+- `src/lib/server/db.ts` has the connection pool, transactions, the time zone setup and the SQL log.
+- `users.ts` → `createGuestUser` assigns the next negative guest ID with `SELECT ... FOR UPDATE`.
+- `users.ts` → `searchCourses` is the fuzzy course search behind the course pickers. It ranks matches using only `LIKE` and `CASE`.
+
+## Schema changes since Phase 2
 
 | Change | Why |
 |---|---|
-| `STUDY_SPOT`: `UNIQUE (X, Y)` | Each point on the map lies in one building, so (X, Y) → Building holds. Making (X, Y) a candidate key keeps STUDY_SPOT in 3NF. Two spots can't share a pin. |
-| `USER.ID` may be negative; `USER.Discord_id` may be NULL (still UNIQUE) | Guest login. Guests have a negative ID and no Discord account. |
-| `CROWD_REPORT`: `CHECK` that at least one survey field is filled | Phase 2 listed this as app-enforced. MySQL 8 can enforce it too, so both do. |
-| `CHECK`s for domains (`Noise_level IN (1,2,3)`, `Num_of_seats >= 0`, X/Y range, course code and Discord ID formats) | These were stated as domain constraints in Phase 2. Now the database enforces them. |
-| `STUDY_SPOT.Building` must be a building on the campus map | App-enforced domain, the same as the other "Other constraints" in Phase 2. |
+| `STUDY_SPOT` gets `UNIQUE (X, Y)` | A point on the map lies in one building, so (X, Y) → Building holds. Making (X, Y) a candidate key keeps `STUDY_SPOT` in 3NF. It also stops two spots from sharing a pin. |
+| `USER.ID` can be negative, and `USER.Discord_id` can be NULL but stays `UNIQUE` | Guest login. Guests get a negative ID and have no Discord account. |
+| `CROWD_REPORT` gets a `CHECK` that at least one survey field is filled | Phase 2 left this to the app. MySQL 8 can enforce it, so both do. |
+| Domain `CHECK`s: `Noise_level IN (1, 2, 3)`, `Num_of_seats >= 0`, the X and Y range, and the course code and Discord ID formats | Phase 2 stated these as domain constraints. The database now enforces them. |
+| `STUDY_SPOT.Building` must be a building on the campus map | The app enforces this, like the other constraints in Phase 2 section 2.3. |
 
-Constraints the app enforces (from Phase 2, section 2.3): every meetup has at least one course (`MEETUP` and its `SUBJECTS` rows are inserted in one transaction), and meetups and RSVPs must be in the future.
+The app also enforces two Phase 2 constraints that MySQL can't. Every meetup has at least one course, because `MEETUP` and its `SUBJECTS` rows are inserted in one transaction. Meetups and RSVPs must be in the future.
 
 ## Normal forms
 
-Every relation is in 3NF. Each is also in BCNF, because the left side of every nontrivial FD is a key.
+Every relation is in 3NF. They are also in BCNF, because the left side of every nontrivial FD is a superkey.
 
-| Relation | Keys | Nontrivial FDs | Why 3NF |
+| Relation | Keys | Nontrivial FDs | Why it's in 3NF |
 |---|---|---|---|
-| USER | ID; Discord_id (unique) | ID → Discord_id, First_name, Last_name | Names determine nothing. A single-attribute PK can't have a partial dependency. |
-| COURSE | Code | Code → Name | Single FD from the key. |
-| STUDY_SPOT | ID; (X, Y) | ID → all; (X, Y) → all | Building and Room_number determine nothing: a building has many spots, and a room can hold several. |
-| MEETUP | ID | ID → Date, Time, Note, Spot_ID | Nothing else determines the spot or the time. |
-| CROWD_REPORT | (Spot_ID, User_ID, Timestamp) | key → Num_of_seats, Noise_level, Is_busy, Photo_url | Survey answers depend on the whole key: no single spot, user or time determines them (2NF). No non-key attribute determines another (3NF). |
-| INTERESTED_IN | (User_ID, Course_code) | key → Type | The role is per user *and* course, so it depends on the whole key. |
-| ATTENDING, SUBJECTS, STUDY_SPOT_AMENITY | all attributes | none | All-key relations. |
+| USER | ID; Discord_id | ID → Discord_id, First_name, Last_name | Names determine nothing. A single-attribute key can't have a partial dependency. |
+| COURSE | Code | Code → Name | The only FD comes from the key. |
+| STUDY_SPOT | ID; (X, Y) | ID → all; (X, Y) → all | Building and Room_number determine nothing. A building has many spots, and one room can hold several. |
+| MEETUP | ID | ID → Date, Time, Note, Spot_ID | No other attribute determines the spot or the time. |
+| CROWD_REPORT | (Spot_ID, User_ID, Timestamp) | key → Num_of_seats, Noise_level, Is_busy, Photo_url | The answers depend on the whole key, so it's in 2NF. No non-key attribute determines another, so it's in 3NF. |
+| INTERESTED_IN | (User_ID, Course_code) | key → Type | A user is a student or tutor per course, so Type depends on the whole key. |
+| ATTENDING, SUBJECTS, STUDY_SPOT_AMENITY | all attributes | none | Every attribute is part of the key. |
 
-The derived study-spot values (average noise, % busy, latest seat count and photo) are computed by the view `STUDY_SPOT_SUMMARY` and never stored, so they can't go out of date.
+The view `STUDY_SPOT_SUMMARY` computes each spot's derived values from the last 30 days of reports: average noise, percent busy, and the latest seat count and photo. They are never stored, so they can't go out of date.
+
+## Seed data
+
+`db/seed.sql` is generated by `bun run db:generate-seed` from `db/generate-seed.ts`. The output is the same on every run.
+
+| Table | Rows | Contents |
+|---|---|---|
+| COURSE | 4,100 | Every course in the public myZou class search for Spring 2027, except 40 with unusual code formats |
+| STUDY_SPOT | 24 | Real campus buildings such as Ellis Library, the MU Student Center, Lafferre and Cornell, placed at their location on the map |
+| STUDY_SPOT_AMENITY | 49 | |
+| USER | 20 | 18 synthetic Discord users and 2 guests |
+| INTERESTED_IN | 73 | |
+| MEETUP, SUBJECTS, ATTENDING | 26, 31, 86 | 20 upcoming meetups and 6 past ones |
+| CROWD_REPORT | 220 | Spread over the 45 days before the seed loads. About 15% are older than 30 days, so the view's 30-day window changes the results. |
+
+Meetup dates and report times are relative to when the seed loads (`CURDATE()` and `NOW()`). A fresh database always has upcoming meetups and recent reports. On an older database they drift into the past, and `bun run db:reset` brings them back.
+
+Regenerating the seed needs a snapshot of the class search (`~/Code/Mizzou Classes/27SP/classes.json`, or pass a path as an argument). Loading the committed `seed.sql` doesn't.
+
+## Campus map
+
+The browser draws the map on a `<canvas>` from `static/campus-map.json`. That file comes from the University's public GIS layers behind [map.missouri.edu](https://map.missouri.edu/arcgis/apps/instant/sidebar/index.html?appid=92c9e7d5b70e43fb807feea86815f294). The Python scripts in `scripts/` simplify and project the buildings, streets, walkways, parking and green space. To rebuild the map, run `bun run map:download` and then `bun run map:build`.
+
+The map is 3750 × 3500 units, and one unit is 2 feet. `STUDY_SPOT.X` and `STUDY_SPOT.Y` are coordinates in this space. Buildings are colored by the average busyness of their spots.
