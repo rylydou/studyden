@@ -53,3 +53,53 @@ html {
 		display: none;
 	}
 }
+
+/* Modal <dialog>s fade and scale in over a dimmed, blurred map. */
+.app-dialog {
+	opacity: 0;
+	transition-property: opacity, scale, display, overlay;
+	transition-duration: 180ms;
+	transition-timing-function: ease-out;
+	transition-behavior: allow-discrete;
+}
+.app-dialog:modal {
+	overscroll-behavior: contain;
+}
+.app-dialog[open] {
+	opacity: 1;
+	scale: 1;
+}
+@starting-style {
+	.app-dialog[open] {
+		opacity: 0;
+	}
+}
+@media (prefers-reduced-motion: no-preference) {
+	.app-dialog {
+		scale: 0.96;
+	}
+	@starting-style {
+		.app-dialog[open] {
+			scale: 0.96;
+		}
+	}
+}
+.app-dialog::backdrop {
+	overflow: hidden;
+	overscroll-behavior: contain;
+	background-color: rgb(31 27 20 / 0);
+	backdrop-filter: blur(0);
+	transition-property: background-color, backdrop-filter, display, overlay;
+	transition-duration: 180ms;
+	transition-behavior: allow-discrete;
+}
+.app-dialog[open]::backdrop {
+	background-color: rgb(31 27 20 / 0.45);
+	backdrop-filter: blur(2px);
+}
+@starting-style {
+	.app-dialog[open]::backdrop {
+		background-color: rgb(31 27 20 / 0);
+		backdrop-filter: blur(0);
+	}
+}

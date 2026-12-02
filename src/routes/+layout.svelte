@@ -8,6 +8,7 @@
 	import Icon from '#lib/components/Icon.svelte';
 	import AccountDialog from '#lib/components/AccountDialog.svelte';
 	import Tooltips from '#lib/components/Tooltips.svelte';
+	import WelcomeDialog from '#lib/components/WelcomeDialog.svelte';
 	import { openAccount } from '#lib/account.ts';
 	import type { LayoutProps } from './$types';
 
@@ -140,5 +141,7 @@
 			onclose={() => history.back()}
 		/>
 	{/if}
+	<!-- Not over the login dialog: it shows on the first map page instead. -->
+	{#if !onDialogPage}<WelcomeDialog />{/if}
 	<Tooltips />
 </div>

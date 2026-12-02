@@ -8,6 +8,7 @@
 	import { enhance } from '$app/forms';
 	import { goto, refreshAll } from '$app/navigation';
 	import { onMount, tick } from 'svelte';
+	import { lightDismissFallback } from '#lib/dialog.ts';
 	import AccountFields from './AccountFields.svelte';
 	import Icon from './Icon.svelte';
 
@@ -57,22 +58,7 @@
 
 	onMount(() => {
 		dialog.showModal();
-		// `closedby="any"` isn't supported everywhere (Safari): close on a press and release
-		// that both land outside the dialog box.
-		if ('closedBy' in HTMLDialogElement.prototype) return;
-		const outside = (e: PointerEvent) => {
-			const r = dialog.getBoundingClientRect();
-			return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-		};
-		let pressedOutside = false;
-		const down = (e: PointerEvent) => (pressedOutside = outside(e));
-		const up = (e: PointerEvent) => pressedOutside && outside(e) && dialog.close();
-		dialog.addEventListener('pointerdown', down);
-		dialog.addEventListener('pointerup', up);
-		return () => {
-			dialog.removeEventListener('pointerdown', down);
-			dialog.removeEventListener('pointerup', up);
-		};
+		return lightDismissFallback(dialog);
 	});
 </script>
 
@@ -80,7 +66,7 @@
 	bind:this={dialog}
 	closedby="any"
 	aria-labelledby="account-title"
-	class="account-dialog m-auto max-h-[calc(100dvh-2rem)] w-[min(26rem,calc(100%-2rem))] overflow-y-auto rounded-box bg-base-100 p-6 text-base-content shadow-2xl"
+	class="app-dialog m-auto max-h-[calc(100dvh-2rem)] w-[min(26rem,calc(100%-2rem))] overflow-y-auto rounded-box bg-base-100 p-6 text-base-content shadow-2xl"
 	{onclose}
 >
 	<div class="mb-5 flex items-center gap-2">
@@ -180,54 +166,3 @@
 		</form>
 	{/if}
 </dialog>
-
-<style>
-	.account-dialog {
-		opacity: 0;
-		transition-property: opacity, scale, display, overlay;
-		transition-duration: 180ms;
-		transition-timing-function: ease-out;
-		transition-behavior: allow-discrete;
-	}
-	.account-dialog:modal {
-		overscroll-behavior: contain;
-	}
-	.account-dialog[open] {
-		opacity: 1;
-		scale: 1;
-	}
-	@starting-style {
-		.account-dialog[open] {
-			opacity: 0;
-		}
-	}
-	@media (prefers-reduced-motion: no-preference) {
-		.account-dialog {
-			scale: 0.96;
-		}
-		@starting-style {
-			.account-dialog[open] {
-				scale: 0.96;
-			}
-		}
-	}
-	.account-dialog::backdrop {
-		overflow: hidden;
-		overscroll-behavior: contain;
-		background-color: rgb(31 27 20 / 0);
-		backdrop-filter: blur(0);
-		transition-property: background-color, backdrop-filter, display, overlay;
-		transition-duration: 180ms;
-		transition-behavior: allow-discrete;
-	}
-	.account-dialog[open]::backdrop {
-		background-color: rgb(31 27 20 / 0.45);
-		backdrop-filter: blur(2px);
-	}
-	@starting-style {
-		.account-dialog[open]::backdrop {
-			background-color: rgb(31 27 20 / 0);
-			backdrop-filter: blur(0);
-		}
-	}
-</style>
